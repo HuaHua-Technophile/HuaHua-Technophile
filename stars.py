@@ -1,4 +1,6 @@
-"""Refresh the public upstream star total. Requires Python 3.10+ and gh."""
+"""Refresh the public upstream star chart. Requires Python 3.10+ and gh."""
+import xml.etree.ElementTree as ET
+from html import escape
 import json
 import re
 import subprocess
@@ -8,7 +10,7 @@ from urllib.parse import urlencode
 
 USER = "HuaHua-Technophile"
 README = Path(__file__).resolve().parent / "README.md"
-START, END = "<!-- stars:start -->", "<!-- stars:end -->"
+
 
 
 def api(path):
@@ -22,7 +24,7 @@ def api(path):
 
 
 def collect(get=api):
-    repos = {}
+    repos = set()
     seen = set()
     for page in range(1, 11):
         query = urlencode(dict(q=f"author:{USER} is:pr is:merged is:public -user:{USER}",
@@ -39,44 +41,96 @@ def collect(get=api):
                 raise ValueError("Unexpected pull request")
             seen.add(item["id"])
             if repo.split("/")[0].lower() != USER.lower():
-                repos.setdefault(repo, set()).add(item["number"])
+                repos.add(repo)
         if page * 100 >= total:
             break
     if len(seen) != total:
         raise ValueError("Partial or inconsistent search results")
     rows = {}
-    for repo, numbers in repos.items():
+    for repo in sorted(repos):
         meta = get("repos/" + repo)
         if meta["private"] or meta["owner"]["login"].lower() == USER.lower():
             continue
         name = meta["full_name"]
         if name.lower() != repo.lower():
             raise ValueError("Unexpected redirect")
-        rows[meta["id"]] = (meta["stargazers_count"], name, sorted(numbers))
+        rows[meta["id"]] = (meta["stargazers_count"], name)
     if not rows:
         raise ValueError("No public upstream repositories")
     return sorted(rows.values(), reverse=True)
 
 
-def render(rows):
-    total = sum(row[0] for row in rows)
-    lines = [START, f"参与维护的项目的总Star：**{total:,}**", "",
-             "<details>", f"<summary>查看 {len(rows)} 个项目和已合并的 PR</summary>", "",
-             "只统计我提交过 PR 且已合并的外部公开仓库。每个仓库只算一次，Star 数取自整个项目。", "",
-             "| 项目 | Star | 已合并的 PR |", "| --- | ---: | --- |"]
-    for count, name, numbers in rows:
-        url = "https://github.com/" + name
-        links = "、".join(f"[#{n}]({url}/pull/{n})" for n in numbers)
-        lines.append(f"| [{name}]({url}) | {count:,} | {links} |")
-    return "\n".join(lines + ["", "</details>", END])
+
+CHART = README.with_name("stars.svg")
+COLORS = ["#68e4ff", "#bb90ff", "#ff96cf", "#91f2bb", "#ffd779", "#ff9760"]
+
+
+def history(rows):
+    names = ",".join(name for _, name in rows)
+    url = "https://api.star-history.com/svg?repos=" + names + "&type=Date&theme=dark"
+    data = subprocess.check_output(["curl", "-fsSL", "--max-time", "35", "--retry", "2", url])
+    if len(data) > 2_000_000 or b"<!DOCTYPE" in data:
+        raise ValueError("Invalid history response")
+    root = ET.fromstring(data)
+    lines = root.findall(".//{*}path[@class='xkcd-chart-xyline']")
+    labels = [t.text.lower() for t in root.findall(".//{*}text") if t.text and "/" in t.text]
+    paths = dict(zip(labels, (p.attrib["d"] for p in lines), strict=True))
+    if set(paths) != set(names.lower().split(",")) or not all(
+            re.fullmatch(r"M[0-9., +\-A-Za-z]+", d) for d in paths.values()):
+        raise ValueError("Missing or invalid history curves")
+    ticks = {}
+    for axis in ("xaxis", "yaxis"):
+        ticks[axis] = []
+        for t in root.findall(f".//{{*}}g[@class='{axis}']//{{*}}text"):
+            x, y = map(float, t.attrib["transform"][10:-1].replace(",", " ").split())
+            ticks[axis].append((x, y, escape(t.text.strip() or "0")))
+        if not ticks[axis]:
+            raise ValueError("Missing axis")
+    return paths, ticks
+
+
+def render(rows, paths, ticks):
+    total = sum(r[0] for r in rows)
+    height = max(398, 218 + len(rows)*44)
+    h = height - 125
+    svg = [f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 {height}" width="1080" height="{height}">
+<title>参与维护的项目的总Star：{total:,} · Star History</title>
+<defs>
+  <radialGradient id="night" cx="0%" cy="0%" r="95%">
+    <stop stop-color="#211733"/><stop offset=".62" stop-color="#090a12"/><stop offset="1" stop-color="#050609"/>
+  </radialGradient>
+  <linearGradient id="ice"><stop stop-color="#85edff"/><stop offset="1" stop-color="#c4a2ff"/></linearGradient>
+</defs>
+<rect width="1080" height="{height}" rx="25" fill="url(#night)"/>
+<g font-family="Arial, sans-serif" fill="#f7f7ff">
+<path fill="url(#ice)" d="M51 31l4.9 10 11 1.6-8 7.8 1.9 11L51 56l-9.8 5.4 1.9-11-8-7.8 11-1.6Z"/>
+<text x="80" y="54" font-size="20" font-weight="bold">参与维护的项目的总Star</text>
+<text x="35" y="136" font-size="78" font-weight="bold" letter-spacing="-3">{total:,}</text>
+<path d="M38 164H325" stroke="#383548"/>
+<text x="408" y="51" font-size="18" letter-spacing="3" font-weight="bold">STAR HISTORY</text>
+<text x="1035" y="51" font-size="15" text-anchor="end" fill="#a5a4bc">star-history.com</text>''']
+    for i, (_, y, label) in enumerate(ticks["yaxis"]):
+        if i % 2 and len(ticks["yaxis"]) > 5:
+            continue
+        yy = 82 + h*y/423.333
+        svg.append(f'<path d="M409 {yy:.2f}H1035" stroke="#2b2c3e"/>'
+                   f'<text x="397" y="{yy+6:.2f}" fill="#b2b2c7" text-anchor="end" font-size="17">{label}</text>')
+    for x, _, label in ticks["xaxis"]:
+        svg.append(f'<text x="{409+x*626/700:.2f}" y="{height-15}" fill="#b2b2c7" text-anchor="middle" font-size="17">{label}</text>')
+    for i, (count, name) in enumerate(rows):
+        y = 207 + i*44
+        color = COLORS[i % len(COLORS)]
+        svg.append(f'<circle cx="47" cy="{y-7}" r="7" fill="{color}"/>'
+                   f'<text x="68" y="{y}" font-size="22" fill="{color}">{escape(name.split("/")[1])}</text>'
+                   f'<text x="325" y="{y}" font-size="22" text-anchor="end">{count:,}</text>'
+                   f'<path transform="translate(409 82) scale({626/700:.6f} {h/423.333:.6f})" '
+                   f'd="{paths[name.lower()]}" stroke="{color}" stroke-width="4" stroke-linecap="round" fill="none"/>')
+    return "\n".join(svg + ["</g></svg>\n"])
 
 
 if __name__ == "__main__":
-    before = README.read_text(encoding="utf-8")
-    if before.count(START) != 1 or before.count(END) != 1 or before.index(START) > before.index(END):
-        raise ValueError("Missing or ambiguous README markers")
-    block = render(collect())
-    after = before.split(START)[0] + block + before.split(END)[1]
-    if after != before:
-        README.write_text(after, encoding="utf-8")
-    print(block)
+    rows = collect()
+    result = render(rows, *history(rows))
+    ET.fromstring(result)
+    CHART.write_text(result, encoding="utf-8")
+    print(f"Updated {len(rows)} projects, {sum(r[0] for r in rows):,} stars")
