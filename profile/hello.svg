@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="64" viewBox="0 0 520 64">
-<title>Hey, I’m Huahua!</title>
+<title>你好，我是花花！</title>
 <style>
 text { font: bold 30px monospace; fill: #6745bb }
 @media(prefers-color-scheme:dark){text{fill:#b8a1ff}}
@@ -8,5 +8,5 @@ text { font: bold 30px monospace; fill: #6745bb }
 <defs><clipPath id="reveal"><rect width="520" height="64">
 <animate attributeName="width" values="120;400;520" keyTimes="0;0.36;1" dur="6s" repeatCount="indefinite"/>
 </rect></clipPath></defs>
-<text x="260" y="42" text-anchor="middle" clip-path="url(#reveal)">Hey, I’m Huahua!</text>
+<text x="260" y="42" text-anchor="middle" clip-path="url(#reveal)">你好，我是花花！</text>
 </svg>

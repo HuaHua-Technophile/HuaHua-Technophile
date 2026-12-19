@@ -1,11 +1,9 @@
-"""Sync the latest public posts, using the same translations as the blog."""
-import json
+"""Sync the latest public posts, using the original RSS titles."""
 import re
 import subprocess
 from datetime import timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
-from urllib.parse import urlencode
 from xml.etree import ElementTree
 
 SITE = "https://hua31.com/"
@@ -42,17 +40,9 @@ def latest(get=fetch):
             break
     if not posts:
         raise ValueError("Empty feed; keeping previous posts")
-    versions = re.findall(r'data-english="([0-9a-f]{64})"', get(""))
-    translations = {}
-    if versions:
-        query = urlencode({"title": versions[:32]}, doseq=True)
-        translations = json.loads(get("api/journal-english?" + query))
     lines = []
     for url, (stamp, title) in posts.items():
-        label = translations.get(title) or title
-        if re.search(r"[\u3400-\u9fff]", label):
-            label = url.rsplit("/", 1)[1].replace("-", " ").capitalize()
-        label = re.sub(r"([\\\[\]*_~<>])", r"\\\1", " ".join(label.split()))
+        label = re.sub(r"([\\\[\]*_~<>])", r"\\\1", " ".join(title.split()))
         lines.append(f"- {stamp:%Y-%m-%d} · [{label}]({url})")
     return "\n".join(lines)
 

@@ -61,18 +61,18 @@ def calendar(days):
         run = run + 1 if v else 0
         longest = max(longest, run)
     body = []
-    for i, (label, value) in enumerate([("Active days", sum(v > 0 for v in values)),
-                                        ("Current streak", run), ("Longest streak", longest)]):
+    for i, (label, value) in enumerate([("活跃天数", sum(v > 0 for v in values)),
+                                        ("当前连续贡献天数", run), ("最长连续贡献天数", longest)]):
         x = 170 + 340*i
         body.append(text(x, 65, value, 49, PALETTE[i], 700, "middle"))
         body.append(text(x, 102, label, 22, "#dde1f3", 500, "middle"))
     body.append('<path d="M340 27v79M680 27v79" stroke="#403657"/>')
-    save("streak", 1020, 130, "Contribution days and streaks within the last year", body)
+    save("streak", 1020, 130, "过去一年的活跃与连续贡献天数", body)
 
     recent = values[-31:]
     peak = max(1, max(recent))
-    body = [text(36, 44, "Daily contributions", 26, CYAN, 700),
-            text(975, 44, f"{sum(recent):,} in 31 days", 22, "#dee2f8", 500, "end")]
+    body = [text(36, 44, "每日贡献", 26, CYAN, 700),
+            text(975, 44, f"近 31 天共 {sum(recent):,} 次", 22, "#dee2f8", 500, "end")]
     for i in range(3):
         y = 224 - 72*i
         body.append(f'<path d="M80 {y}H972" stroke="#34314b"/>')
@@ -85,7 +85,7 @@ def calendar(days):
         body.append(f'<circle cx="{x:.1f}" cy="{y}" r="4" fill="#ebedff"/>')
         if i % 5 == 0:
             body.append(text(round(x), 258, days[i-31]["date"][5:], 17, "#bac2dc", 500, "middle"))
-    save("activity", 1020, 278, "Daily contributions over the last 31 days", body)
+    save("activity", 1020, 278, "最近 31 天的每日贡献", body)
 
 
 def cards(user, c):
@@ -95,22 +95,22 @@ def cards(user, c):
     for repo in repos["nodes"]:
         for edge in repo["languages"]["edges"]:
             totals[edge["node"]["name"]] += edge["size"]
-    metrics = [("Public repositories", repos["totalCount"]),
-               ("Stars on my projects", sum(r["stargazerCount"] for r in repos["nodes"])),
-               ("Followers", user["followers"]["totalCount"]),
-               ("Commit contributions", c["totalCommitContributions"]),
-               ("Pull requests opened", c["totalPullRequestContributions"]),
-               ("Issues opened", c["totalIssueContributions"])]
-    body = [text(29, 44, "GitHub overview", 27, CYAN, 700)]
+    metrics = [("公开仓库", repos["totalCount"]),
+               ("个人项目星标", sum(r["stargazerCount"] for r in repos["nodes"])),
+               ("关注者", user["followers"]["totalCount"]),
+               ("代码提交贡献", c["totalCommitContributions"]),
+               ("发起的拉取请求", c["totalPullRequestContributions"]),
+               ("发起的议题", c["totalIssueContributions"])]
+    body = [text(29, 44, "GitHub 概览", 27, CYAN, 700)]
     for i, (label, count) in enumerate(metrics):
         y = 85 + 34*i
         body += [text(30, y, label, 21), text(467, y, f"{count:,}", 22, LILAC, 700, "end")]
-    body.append(text(29, 307, "Non-fork repos · Activity over the past year", 17, "#b7bfd9"))
-    save("overview", 500, 334, "Public projects and annual activity", body)
-    body = [text(29, 44, "Languages by code size", 27, LILAC, 700)]
+    body.append(text(29, 307, "仓库不含 Fork · 贡献统计周期为过去一年", 17, "#b7bfd9"))
+    save("overview", 500, 334, "公开项目与年度贡献", body)
+    body = [text(29, 44, "编程语言占比（按代码字节数）", 27, LILAC, 700)]
     top = totals.most_common(5)
     if len(totals) > 5:
-        top.append(("Other", sum(totals.values()) - sum(n for _, n in top)))
+        top.append(("其他", sum(totals.values()) - sum(n for _, n in top)))
     left = 30
     for i, (name, n) in enumerate(top):
         share = n / sum(totals.values())
@@ -119,15 +119,15 @@ def cards(user, c):
                  f'<circle cx="39" cy="{y-7}" r="6" fill="{PALETTE[i]}"/>',
                  text(59, y, name, 21), text(467, y, f"{share:.1%}", 21, PALETTE[i], 600, "end")]
         left += 440*share
-    save("languages", 500, 334, "Language bytes in public non-fork repositories", body)
+    save("languages", 500, 334, "公开非 Fork 仓库的代码语言占比", body)
 
 def graphics(days):
     maximum = max(1, max(d["contributionCount"] for d in days))
     offset = (date.fromisoformat(days[0]["date"]).weekday()+1) % 7
     cells = {divmod(i+offset, 7): d["contributionCount"] for i, d in enumerate(days)}
     width = max(x for x, _ in cells)+1
-    body = [text(35, 45, "Contribution skyline", 26, CYAN, 700),
-            text(985, 45, f'{sum(cells.values()):,} contributions', 24, LILAC, 700, "end"),
+    body = [text(35, 45, "年度贡献天际线", 26, CYAN, 700),
+            text(985, 45, f'共 {sum(cells.values()):,} 次贡献', 24, LILAC, 700, "end"),
             text(35, 77, days[0]["date"] + "   —   " + days[-1]["date"], 18, "#b7bfd9")]
     for (x, y), n in cells.items():
         h = round(110 * sqrt(n / maximum)) + 2
@@ -137,7 +137,7 @@ def graphics(days):
                     f'<path d="M-7 0l7 3v-{h}l-7-3Z" opacity=".5"/>'
                     f'<path d="M7 0l-7 3v-{h}l7-3Z" opacity=".8"/>'
                     f'<path d="M-7 -{h}l7 3 7-3-7-3Z"/></g>')
-    save("skyline", 1020, 365, "One column per day, scaled by square root of contributions", body)
+    save("skyline", 1020, 365, "每列代表一天，高度按贡献次数的平方根缩放", body)
     # Follow adjacent days in a continuous zigzag. Fade each square as the head passes.
     route = [(x, y) for x in range(width) for y in (range(7) if x%2 == 0 else range(6,-1,-1))]
     path = "M" + " L".join(f"{x*18} {y*18}" for x, y in route)
@@ -162,7 +162,7 @@ def graphics(days):
             body.append(f'<circle class="snake" cx="10" cy="10" r="{7-.47*i}" fill="{color}">'
                         f'<animateMotion path="{path}" dur="28s" begin="{.066*i}s" calcMode="linear" '
                         'keyPoints="0;0;1;1" keyTimes="0;.04;.92;1" repeatCount="indefinite"/></circle>')
-        save("snake-"+theme, width*18+2, 128, "Contribution snake", body, False)
+        save("snake-"+theme, width*18+2, 128, "贡献日历贪吃蛇", body, False)
 
 
 if __name__ == "__main__":

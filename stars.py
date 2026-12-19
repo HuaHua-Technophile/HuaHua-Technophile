@@ -60,8 +60,8 @@ def collect(get=api):
 
 def update(document, rows):
     total = sum(count for count, _ in rows)
-    pattern = r"(<!-- stars:start -->\s*)\*\*[0-9,]+ stars\*\*(\s*<!-- stars:end -->)"
-    result, matches = re.subn(pattern, rf"\g<1>**{total:,} stars**\g<2>", document)
+    pattern = r"(<!-- stars:start -->\s*)\*\*[0-9,]+ 个星标\*\*(\s*<!-- stars:end -->)"
+    result, matches = re.subn(pattern, rf"\g<1>**{total:,} 个星标**\g<2>", document)
     if matches != 1:
         raise ValueError("Expected exactly one star total")
     return result
