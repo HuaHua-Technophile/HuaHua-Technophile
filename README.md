@@ -73,6 +73,20 @@ I like building my own fixes for everyday annoyances. My manga collection is spl
 </td></tr>
 </table>
 
+## 📝 Latest blog posts
+
+<!-- blog:start -->
+
+- 2026-12-19 · [How to support both Dark Reader and Chrome Auto Dark Mode](https://hua31.com/posts/chrome-auto-dark-theme-dark-reader)
+- 2026-12-15 · [Three RSS feeds, one Codex quota announcement. How do you send just one alert?](https://hua31.com/posts/codex-rss-deduplication)
+- 2026-12-14 · [Troubleshooting Windows Remote Desktop from the local machine to a remote network](https://hua31.com/posts/remote-connection-troubleshooting)
+- 2026-12-14 · [Tailscale took a detour through San Francisco. How do I verify the Hong Kong peer relay?](https://hua31.com/posts/tailscale-peer-relay)
+- 2026-12-13 · [Does prioritizing AVC 4:4:4 make spreadsheets scroll more smoothly over 4K RDP?](https://hua31.com/posts/rdp-4k-avc444)
+
+<!-- blog:end -->
+
+[All posts ↗](https://hua31.com/) · [Subscribe via RSS ↗](https://hua31.com/rss.xml)
+
 ## 📊 GitHub stats
 
 <div align="center">
