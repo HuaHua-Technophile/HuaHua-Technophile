@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="886" height="54" viewBox="0 0 886 54">
+<title>Tools and languages</title>
+<g font-family="Arial,sans-serif" font-size="21" font-weight="bold" text-anchor="middle">
+<g transform="translate(0 0)"><rect width="98" height="54" rx="12" fill="#141828"/><text x="49" y="35" fill="#74eab3">Vue</text></g>
+<g transform="translate(108 0)"><rect width="173" height="54" rx="12" fill="#141828"/><text x="86" y="35" fill="#80c3ff">TypeScript</text></g>
+<g transform="translate(291 0)"><rect width="175" height="54" rx="12" fill="#141828"/><text x="87" y="35" fill="#f9df7c">JavaScript</text></g>
+<g transform="translate(476 0)"><rect width="130" height="54" rx="12" fill="#141828"/><text x="65" y="35" fill="#9adfff">Python</text></g>
+<g transform="translate(616 0)"><rect width="98" height="54" rx="12" fill="#141828"/><text x="49" y="35" fill="#ffab86">Java</text></g>
+<g transform="translate(724 0)"><rect width="162" height="54" rx="12" fill="#141828"/><text x="81" y="35" fill="#acf489">Android</text></g>
+</g></svg>

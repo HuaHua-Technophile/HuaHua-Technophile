@@ -1,37 +1,73 @@
 [![HUAHUA · Personal blog](banner.png)](https://hua31.com/)
 
-## Hey, I’m Huahua 👋
+<div align="center">
+  <img src="profile/hello.svg" width="520" alt="Hey, I’m Huahua!">
+  <br>
+  <a href="https://hua31.com/"><img alt="Personal blog" src="https://img.shields.io/badge/Blog-hua31.com-7250bd?style=flat-square"></a>
+  <a href="https://pareto.hua31.com/"><img alt="AI model explorer" src="https://img.shields.io/badge/AI-Model%20Explorer-087c90?style=flat-square"></a>
+  <a href="https://github.com/HuaHua-Technophile?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/HuaHua-Technophile?label=Followers&amp;style=flat-square&amp;color=805ad5"></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=HuaHua-Technophile&amp;label=Profile+views&amp;color=7550b7&amp;style=flat-square">
+  <br><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/snake-dark.svg">
+    <img src="profile/snake-light.svg" width="100%" alt="A snake moving through my GitHub contribution calendar">
+  </picture>
+</div>
 
-**Frontend Developer · Graphic Designer · Enterprise Forward Deployed Engineer**
+## 🙋 Hello
+
+<table>
+<tr><td>
+
+### 🤺 About me
+
+<img align="right" width="88" alt="Huahua" src="https://avatars.githubusercontent.com/u/86878272?v=4">
 
 **FPS skills maxed out** · **Motion design enthusiast** · **Liquid Glass fan**
 
-I like building my own fixes for everyday annoyances. My manga collection is split into folders by volume. I wanted to open the parent folder once and keep reading straight through to the last page. That’s how PicBranch started.
+I’m a sucker for visuals. Give me a pitch-black background, a little Liquid Glass, and a transition so smooth I’ll click the button again just to watch it.
 
 I’m into AI, especially the economics of it. When two models score about the same, I want to know how much each one costs to finish the same job.
 
-I’m a sucker for visuals. Give me a pitch-black background, a little Liquid Glass, and a transition so smooth I’ll click the button again just to watch it.
+</td></tr>
+<tr><td>
 
-## Projects I’ve contributed to
+### 🏢 What I do
 
-![Combined GitHub stars and historical trends for projects I’ve contributed to](stars.svg)
+**Frontend Developer · Graphic Designer · Enterprise Forward Deployed Engineer**
 
-## Things I’ve built
+I like building my own fixes for everyday annoyances. My manga collection is split into folders by volume. I wanted to open the parent folder once and keep reading straight through to the last page. That’s how PicBranch started.
 
-**[PicBranch](https://github.com/HuaHua-Technophile/PicBranch)**
+<img src="profile/stack.svg" width="100%" alt="Vue, TypeScript, JavaScript, Python, Java and Android">
 
-Read across folders on your Android device or NAS. Pick up right where you left off, down to the page.
+</td></tr>
+<tr><td>
 
-**[AI Model Price–Performance Explorer](https://pareto.hua31.com/)**
+### 🛠️ Things I’ve built
 
-Plot benchmark scores against cost per task to see how much extra performance your money buys.
-
-**[Pure Black OLED Theme](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme)**
-
-Give VS Code a true black background while keeping the syntax colors from Dark 2026.
-
-**[CourseGuard](https://github.com/HuaHua-Technophile/CourseGuard)**
-
-Switch between class schedules in WeChat and set custom start and end times for each period.
+- **[PicBranch](https://github.com/HuaHua-Technophile/PicBranch)** · Read across folders on your Android device or NAS. Pick up right where you left off, down to the page.
+- **[AI Model Price–Performance Explorer](https://pareto.hua31.com/)** · Plot benchmark scores against cost per task to see how much extra performance your money buys.
+- **[Pure Black OLED Theme](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme)** · Give VS Code a true black background while keeping the syntax colors from Dark 2026.
+- **[CourseGuard](https://github.com/HuaHua-Technophile/CourseGuard)** · Switch between class schedules in WeChat and set custom start and end times for each period.
 
 [My blog ↗](https://hua31.com/) · [More projects ↗](https://github.com/HuaHua-Technophile?tab=repositories)
+
+</td></tr>
+</table>
+
+## 📊 GitHub stats
+
+<div align="center">
+  <img width="49%" src="profile/overview.svg" alt="Public repositories, stars, followers and annual activity">
+  <img width="49%" src="profile/languages.svg" alt="Languages by code size in my public non-fork repositories">
+  <br><br>
+  <img width="100%" src="profile/streak.svg" alt="Active days and streaks over the past year">
+  <br><br>
+  <img width="100%" src="profile/activity.svg" alt="Daily contributions over the last 31 days">
+  <br><br>
+  <img width="100%" src="profile/skyline.svg" alt="A 3D skyline of the past year’s contributions">
+</div>
+
+### ⭐ Projects I’ve contributed to
+
+![Combined GitHub stars and historical trends for projects I’ve contributed to](stars.svg)
