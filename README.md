@@ -50,10 +50,7 @@ I like building my own fixes for everyday annoyances. My manga collection is spl
   <img src="profile/icons/nodejs.svg" alt="Node.js" title="Node.js" width="44" height="44">
   <img src="profile/icons/pnpm.svg" alt="pnpm" title="pnpm" width="44" height="44">
   <br>
-  <img src="profile/icons/git.svg" alt="Git" title="Git" width="44" height="44">
-  <img src="profile/icons/github.svg" alt="GitHub" title="GitHub" width="44" height="44">
   <img src="profile/icons/vscode.svg" alt="Visual Studio Code" title="Visual Studio Code" width="44" height="44">
-  <img src="profile/icons/py.svg" alt="Python" title="Python" width="44" height="44">
   <img src="profile/icons/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="44" height="44">
   <img src="profile/icons/jianying.png" alt="Jianying (CapCut)" title="Jianying (CapCut)" width="44" height="44">
   <img src="profile/icons/codex.svg" alt="OpenAI Codex" title="OpenAI Codex" width="44" height="44">
