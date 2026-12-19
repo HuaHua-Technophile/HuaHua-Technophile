@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 398" width="1080" height="398">
-<title>参与维护的项目的总Star：15,095 · Star History</title>
+<title>Combined GitHub stars · 15,095 · Star History</title>
 <defs>
   <radialGradient id="night" cx="0%" cy="0%" r="95%">
     <stop stop-color="#211733"/><stop offset=".62" stop-color="#090a12"/><stop offset="1" stop-color="#050609"/>
@@ -9,7 +9,7 @@
 <rect width="1080" height="398" rx="25" fill="url(#night)"/>
 <g font-family="Arial, sans-serif" fill="#f7f7ff">
 <path fill="url(#ice)" d="M51 31l4.9 10 11 1.6-8 7.8 1.9 11L51 56l-9.8 5.4 1.9-11-8-7.8 11-1.6Z"/>
-<text x="80" y="54" font-size="20" font-weight="bold">参与维护的项目的总Star</text>
+<text x="80" y="54" font-size="20" font-weight="bold">TOTAL STARS</text>
 <text x="35" y="136" font-size="78" font-weight="bold" letter-spacing="-3">15,095</text>
 <path d="M38 164H325" stroke="#383548"/>
 <text x="408" y="51" font-size="18" letter-spacing="3" font-weight="bold">STAR HISTORY</text>

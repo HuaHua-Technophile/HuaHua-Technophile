@@ -1,27 +1,37 @@
-[![HUAHUA · 花花的个人博客](banner.png)](https://hua31.com/)
+[![HUAHUA · Personal blog](banner.png)](https://hua31.com/)
 
-## 你好，我是花花 👋
+## Hey, I’m Huahua 👋
 
-**前端开发、平面设计、企业FDE**
+**Frontend Developer · Graphic Designer · Enterprise Forward Deployed Engineer**
 
-FPS技术力MAX、动效狂热者、液态玻璃拥护者。
+**FPS skills maxed out** · **Motion design enthusiast** · **Liquid Glass fan**
 
-喜欢自己开发解决问题。漫画分卷存在不同文件夹里，我想选一次目录就能一直往下翻。于是有了图枝。
+I like building my own fixes for everyday annoyances. My manga collection is split into folders by volume. I wanted to open the parent folder once and keep reading straight through to the last page. That’s how PicBranch started.
 
-喜欢AI，尤其注重性价比。两个模型分数差不多，我更想知道，同一个任务跑完，各要花多少钱？
+I’m into AI, especially the economics of it. When two models score about the same, I want to know how much each one costs to finish the same job.
 
-极其偏好暗色模式、液态玻璃、动效、以及各类视觉效果，纯种视觉动物。
+I’m a sucker for visuals. Give me a pitch-black background, a little Liquid Glass, and a transition so smooth I’ll click the button again just to watch it.
 
-![参与维护的项目的总Star与各项目历史走势](stars.svg)
+## Projects I’ve contributed to
 
-## 自己也写了
+![Combined GitHub stars and historical trends for projects I’ve contributed to](stars.svg)
 
-**[图枝 PicBranch](https://github.com/HuaHua-Technophile/PicBranch)**　用 Android 连着翻看手机和 NAS 上的图片，读到哪一页，下次就从哪一页继续。
+## Things I’ve built
 
-**[AI 模型性价比排行榜](https://pareto.hua31.com/)**　把评测成绩和任务成本放在同一张图里，看看多花的钱能换来多少提升。
+**[PicBranch](https://github.com/HuaHua-Technophile/PicBranch)**
 
-**[纯黑 OLED 主题](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme)**　把 VS Code 的背景调到纯黑，保留 Dark 2026 原来的代码配色。
+Read across folders on your Android device or NAS. Pick up right where you left off, down to the page.
 
-**[课镖客 CourseGuard](https://github.com/HuaHua-Technophile/CourseGuard)**　在微信里切换多份课表，每节课的时间都能自己设。
+**[AI Model Price–Performance Explorer](https://pareto.hua31.com/)**
 
-[个人博客 ↗](https://hua31.com/) · [更多作品 ↗](https://github.com/HuaHua-Technophile?tab=repositories)
+Plot benchmark scores against cost per task to see how much extra performance your money buys.
+
+**[Pure Black OLED Theme](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme)**
+
+Give VS Code a true black background while keeping the syntax colors from Dark 2026.
+
+**[CourseGuard](https://github.com/HuaHua-Technophile/CourseGuard)**
+
+Switch between class schedules in WeChat and set custom start and end times for each period.
+
+[My blog ↗](https://hua31.com/) · [More projects ↗](https://github.com/HuaHua-Technophile?tab=repositories)
