@@ -1,4 +1,4 @@
-Skill Icons https://github.com/tandpfun/skill-icons (HTML through Photoshop)
+Skill Icons https://github.com/tandpfun/skill-icons (HTML through Premiere Pro)
 MIT License
 
 Copyright (c) 2022 tandpfun

@@ -52,6 +52,7 @@ I like building my own fixes for everyday annoyances. My manga collection is spl
   <br>
   <img src="profile/icons/vscode.svg" alt="Visual Studio Code" title="Visual Studio Code" width="44" height="44">
   <img src="profile/icons/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="44" height="44">
+  <img src="profile/icons/pr.svg" alt="Adobe Premiere Pro" title="Adobe Premiere Pro" width="44" height="44">
   <img src="profile/icons/jianying.png" alt="Jianying (CapCut)" title="Jianying (CapCut)" width="44" height="44">
   <img src="profile/icons/codex.svg" alt="OpenAI Codex" title="OpenAI Codex" width="44" height="44">
   <img src="profile/icons/claudecode.svg" alt="Claude Code" title="Claude Code" width="44" height="44">
