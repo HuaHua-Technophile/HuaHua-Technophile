@@ -38,7 +38,27 @@ I’m into AI, especially the economics of it. When two models score about the s
 
 I like building my own fixes for everyday annoyances. My manga collection is split into folders by volume. I wanted to open the parent folder once and keep reading straight through to the last page. That’s how PicBranch started.
 
-<img src="profile/stack.svg" width="100%" alt="Vue, TypeScript, JavaScript, Python, Java and Android">
+### Skill Icons
+
+<p align="center">
+  <img src="profile/icons/html.svg" alt="HTML5" title="HTML5" width="44" height="44">
+  <img src="profile/icons/css.svg" alt="CSS" title="CSS" width="44" height="44">
+  <img src="profile/icons/js.svg" alt="JavaScript" title="JavaScript" width="44" height="44">
+  <img src="profile/icons/ts.svg" alt="TypeScript" title="TypeScript" width="44" height="44">
+  <img src="profile/icons/vue.svg" alt="Vue.js" title="Vue.js" width="44" height="44">
+  <img src="profile/icons/vite.svg" alt="Vite" title="Vite" width="44" height="44">
+  <img src="profile/icons/nodejs.svg" alt="Node.js" title="Node.js" width="44" height="44">
+  <img src="profile/icons/pnpm.svg" alt="pnpm" title="pnpm" width="44" height="44">
+  <br>
+  <img src="profile/icons/git.svg" alt="Git" title="Git" width="44" height="44">
+  <img src="profile/icons/github.svg" alt="GitHub" title="GitHub" width="44" height="44">
+  <img src="profile/icons/vscode.svg" alt="Visual Studio Code" title="Visual Studio Code" width="44" height="44">
+  <img src="profile/icons/py.svg" alt="Python" title="Python" width="44" height="44">
+  <img src="profile/icons/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="44" height="44">
+  <img src="profile/icons/jianying.png" alt="Jianying (CapCut)" title="Jianying (CapCut)" width="44" height="44">
+  <img src="profile/icons/codex.svg" alt="OpenAI Codex" title="OpenAI Codex" width="44" height="44">
+  <img src="profile/icons/claudecode.svg" alt="Claude Code" title="Claude Code" width="44" height="44">
+</p>
 
 </td></tr>
 <tr><td>
@@ -70,4 +90,8 @@ I like building my own fixes for everyday annoyances. My manga collection is spl
 
 ### ⭐ Projects I’ve contributed to
 
-![Combined GitHub stars and historical trends for projects I’ve contributed to](stars.svg)
+<!-- stars:start -->
+
+**15,095 stars**
+
+<!-- stars:end -->

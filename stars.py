@@ -1,6 +1,4 @@
-"""Refresh the public upstream star chart. Requires Python 3.10+ and gh."""
-import xml.etree.ElementTree as ET
-from html import escape
+"""Refresh the public upstream star total. Requires Python 3.10+ and gh."""
 import json
 import re
 import subprocess
@@ -60,77 +58,19 @@ def collect(get=api):
     return sorted(rows.values(), reverse=True)
 
 
-
-CHART = README.with_name("stars.svg")
-COLORS = ["#68e4ff", "#bb90ff", "#ff96cf", "#91f2bb", "#ffd779", "#ff9760"]
-
-
-def history(rows):
-    names = ",".join(name for _, name in rows)
-    url = "https://api.star-history.com/svg?repos=" + names + "&type=Date&theme=dark"
-    data = subprocess.check_output(["curl", "-fsSL", "--max-time", "35", "--retry", "2", url])
-    if len(data) > 2_000_000 or b"<!DOCTYPE" in data:
-        raise ValueError("Invalid history response")
-    root = ET.fromstring(data)
-    lines = root.findall(".//{*}path[@class='xkcd-chart-xyline']")
-    labels = [t.text.lower() for t in root.findall(".//{*}text") if t.text and "/" in t.text]
-    paths = dict(zip(labels, (p.attrib["d"] for p in lines), strict=True))
-    if set(paths) != set(names.lower().split(",")) or not all(
-            re.fullmatch(r"M[0-9., +\-A-Za-z]+", d) for d in paths.values()):
-        raise ValueError("Missing or invalid history curves")
-    ticks = {}
-    for axis in ("xaxis", "yaxis"):
-        ticks[axis] = []
-        for t in root.findall(f".//{{*}}g[@class='{axis}']//{{*}}text"):
-            x, y = map(float, t.attrib["transform"][10:-1].replace(",", " ").split())
-            ticks[axis].append((x, y, escape(t.text.strip() or "0")))
-        if not ticks[axis]:
-            raise ValueError("Missing axis")
-    return paths, ticks
-
-
-def render(rows, paths, ticks):
-    total = sum(r[0] for r in rows)
-    height = max(398, 218 + len(rows)*44)
-    h = height - 125
-    svg = [f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 {height}" width="1080" height="{height}">
-<title>Combined GitHub stars · {total:,} · Star History</title>
-<defs>
-  <radialGradient id="night" cx="0%" cy="0%" r="95%">
-    <stop stop-color="#211733"/><stop offset=".62" stop-color="#090a12"/><stop offset="1" stop-color="#050609"/>
-  </radialGradient>
-  <linearGradient id="ice"><stop stop-color="#85edff"/><stop offset="1" stop-color="#c4a2ff"/></linearGradient>
-</defs>
-<rect width="1080" height="{height}" rx="25" fill="url(#night)"/>
-<g font-family="Arial, sans-serif" fill="#f7f7ff">
-<path fill="url(#ice)" d="M51 31l4.9 10 11 1.6-8 7.8 1.9 11L51 56l-9.8 5.4 1.9-11-8-7.8 11-1.6Z"/>
-<text x="80" y="54" font-size="20" font-weight="bold">TOTAL STARS</text>
-<text x="35" y="136" font-size="78" font-weight="bold" letter-spacing="-3">{total:,}</text>
-<path d="M38 164H325" stroke="#383548"/>
-<text x="408" y="51" font-size="18" letter-spacing="3" font-weight="bold">STAR HISTORY</text>
-<text x="1035" y="51" font-size="15" text-anchor="end" fill="#a5a4bc">star-history.com</text>''']
-    for i, (_, y, label) in enumerate(ticks["yaxis"]):
-        if i % 2 and len(ticks["yaxis"]) > 5:
-            continue
-        yy = 82 + h*y/423.333
-        svg.append(f'<path d="M409 {yy:.2f}H1035" stroke="#2b2c3e"/>'
-                   f'<text x="397" y="{yy+6:.2f}" fill="#b2b2c7" text-anchor="end" font-size="17">{label}</text>')
-    for x, _, label in ticks["xaxis"]:
-        svg.append(f'<text x="{409+x*626/700:.2f}" y="{height-15}" fill="#b2b2c7" text-anchor="middle" font-size="17">{label}</text>')
-    for i, (count, name) in enumerate(rows):
-        y = 207 + i*44
-        color = COLORS[i % len(COLORS)]
-        svg.append(f'<circle cx="47" cy="{y-7}" r="7" fill="{color}"/>'
-                   f'<text x="68" y="{y}" font-size="22" fill="{color}">{escape(name.split("/")[1])}</text>'
-                   f'<text x="325" y="{y}" font-size="22" text-anchor="end">{count:,}</text>'
-                   f'<path transform="translate(409 82) scale({626/700:.6f} {h/423.333:.6f})" '
-                   f'd="{paths[name.lower()]}" stroke="{color}" stroke-width="4" stroke-linecap="round" fill="none"/>')
-    return "\n".join(svg + ["</g></svg>\n"])
+def update(document, rows):
+    total = sum(count for count, _ in rows)
+    pattern = r"(<!-- stars:start -->\s*)\*\*[0-9,]+ stars\*\*(\s*<!-- stars:end -->)"
+    result, matches = re.subn(pattern, rf"\g<1>**{total:,} stars**\g<2>", document)
+    if matches != 1:
+        raise ValueError("Expected exactly one star total")
+    return result
 
 
 if __name__ == "__main__":
+    original = README.read_bytes().decode("utf-8")
     rows = collect()
-    result = render(rows, *history(rows))
-    ET.fromstring(result)
-    CHART.write_text(result, encoding="utf-8")
-    print(f"Updated {len(rows)} projects, {sum(r[0] for r in rows):,} stars")
+    updated = update(original, rows)
+    if updated != original:
+        README.write_bytes(updated.encode("utf-8"))
+    print(f"{len(rows)} repositories, {sum(n for n, _ in rows):,} stars")
