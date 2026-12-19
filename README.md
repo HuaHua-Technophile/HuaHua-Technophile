@@ -10,7 +10,7 @@
 
 **[WorkBuddy](https://github.com/HuaHua-Technophile/workbuddy-task-manager) 和 [Qoder](https://github.com/HuaHua-Technophile/qoder-task-manager) 任务管理工具**　用 AI 写代码久了，光看任务标题很难找回之前的对话。我写了两个 Skill，方便整理标题、迁移任务，改错了还能从备份恢复。
 
-我在 [hua31.com](https://hua31.com/) 写技术笔记，博客里也放了一个 Codex 重置日历。
+我在 [hua31.com](https://hua31.com/) 写技术笔记，博客里也放了一个 Codex 重置日历。欢迎给我写信，邮箱是 [feedback@hua31.com](mailto:feedback@hua31.com)。
 
 ---
 
