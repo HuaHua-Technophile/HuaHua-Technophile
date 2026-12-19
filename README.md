@@ -28,4 +28,4 @@
 
 自己也写了：[图枝 PicBranch](https://github.com/HuaHua-Technophile/PicBranch)、[AI 模型性价比排行榜](https://pareto.hua31.com/)、[纯黑 OLED 主题](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme)、[课镖客 CourseGuard](https://github.com/HuaHua-Technophile/CourseGuard)
 
-[个人博客](https://hua31.com/) · [feedback@hua31.com](mailto:feedback@hua31.com)
+[个人博客](https://hua31.com/)
