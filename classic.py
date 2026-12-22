@@ -73,6 +73,9 @@ def render(svg, repos):
         raise ValueError("Unexpected Metrics layout")
     if re.search(r"<script|<iframe|\son\w+=|(?:href|src)=[\"']https?:", svg, re.I):
         raise ValueError("Unexpected active content")
+    # GitHub raw content CSP can block the embedded avatar. Match the classic placeholder.
+    svg = re.sub(r'<img class="avatar" [^>]+>', '<span class="avatar" style="display:inline-block;width:20px;height:20px;background:#959da5"></span>', svg)
+    svg = re.sub(r'(<svg [^>]*?height=")(\d+)"', lambda m: m[1] + str(int(m[2]) + 44) + '"', svg, count=1)
     ET.fromstring(svg)
     return svg
 
