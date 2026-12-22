@@ -17,9 +17,10 @@ jobs:
       - run: python3 sync_blog.py
       - name: Publish only changed posts
         run: |
-          git diff --quiet -- README.md && exit 0
+          git diff --quiet -- README.md README_CN.md && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md
+          git add README.md README_CN.md
           git commit -m 'Sync latest posts from hua31.com'
+          git pull --rebase origin main
           git push

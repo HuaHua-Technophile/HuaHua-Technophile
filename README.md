@@ -1,51 +1,60 @@
-[![HUAHUA · 个人博客](banner.png)](https://hua31.com/)
+[![HUAHUA · Personal blog](banner.png)](https://hua31.com/)
 
 <div align="center">
-  <img src="profile/hello.svg" width="520" alt="你好，我是花花！">
+  <img src="profile/en/hello.svg" width="520" alt="Hey, I’m Huahua!">
 </div>
 
 <div align="center">
-  <a href="https://hua31.com/"><img alt="个人博客" src="https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-hua31.com-7250bd?style=flat-square"></a>
-  <a href="mailto:feedback@hua31.com"><img alt="邮箱 feedback@hua31.com" src="https://img.shields.io/badge/%E9%82%AE%E7%AE%B1-feedback%40hua31.com-087c90?style=flat-square"></a>
-  <a href="https://github.com/HuaHua-Technophile?tab=followers"><img alt="GitHub 关注者" src="https://img.shields.io/github/followers/HuaHua-Technophile?label=%E5%85%B3%E6%B3%A8%E8%80%85&amp;style=flat-square&amp;color=805ad5"></a>
-  <img alt="主页访问量" src="https://komarev.com/ghpvc/?username=HuaHua-Technophile&amp;label=%20%20%20%20%E8%AE%BF%E9%97%AE%E9%87%8F%20%20%20%20&amp;color=7550b7&amp;style=flat-square">
-  <!-- stars:start --><img alt="开源共建贡献 15,159 Stars" title="个人作品与外部项目合计 15,159 个星标" src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90%E5%85%B1%E5%BB%BA%E8%B4%A1%E7%8C%AE-%E2%98%85%2015.2K-7250bd?style=flat-square"><!-- stars:end -->
+  <a href="https://hua31.com/"><img alt="Personal blog" src="https://img.shields.io/badge/Blog-hua31.com-7250bd?style=flat-square"></a>
+  <a href="mailto:feedback@hua31.com"><img alt="Email feedback@hua31.com" src="https://img.shields.io/badge/Email-feedback%40hua31.com-087c90?style=flat-square"></a>
+  <a href="https://github.com/HuaHua-Technophile?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/HuaHua-Technophile?label=Followers&amp;style=flat-square&amp;color=805ad5"></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=HuaHua-Technophile&amp;label=Views&amp;color=7550b7&amp;style=flat-square">
+  <!-- stars:start --><img alt="Open source 15,160 Stars" title="15,160 stars across my projects and projects I contributed to" src="https://img.shields.io/badge/Open%20source-%E2%98%85%2015.2K-7250bd?style=flat-square"><!-- stars:end -->
+  <a href="https://github.com/HuaHua-Technophile/HuaHua-Technophile/blob/main/README_CN.md"><img alt="中文" src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-6252ac?style=flat-square"></a>
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/snake-dark.svg">
-    <img src="profile/snake-light.svg" width="100%" alt="贡献日历贪吃蛇动画">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/en/snake-dark.svg">
+    <img src="profile/en/snake-light.svg" width="100%" alt="A snake moving through my contribution calendar">
   </picture>
 </div>
 
 <table>
 <tr><td>
 
-### 🤺 关于我
+### 🤺 About me
 
-<img align="right" width="88" alt="花花" src="https://avatars.githubusercontent.com/u/86878272?v=4">
+<img align="right" width="88" alt="Huahua" src="https://avatars.githubusercontent.com/u/86878272?v=4">
 
-计算机专业数年练习生，喜欢唱跳Rap乒乓球。
+I’ve spent years training for my big debut in computer science. My talents include singing, dancing, rapping, and table tennis.
 
-FPS技术力MAX，曾经在某老牌射击游戏里6次打进排行榜前百。
+FPS skills maxed out. I made the top 100 six times in a certain old-school shooter.
 
-纯种视觉动物，所以从前端开发出道。后来又去精进平面设计，终于练就了“老人,地铁,手机.jpg”般的优秀审美。
+I’m a visual creature, so I got my start in frontend development. Then I studied graphic design until I’d perfected the discerning gaze of the old man squinting at his phone on the subway.
 
-再后来，学全栈，练综合素养，终于成了**企业AI-FDE（AI赋能、数字化转型工程师）**。其实就是把「售前、客户经理、实施、技术支持、陪跑」打包改了个名。简称「高级外包」，又名「贴身客服」。
+I went full stack, picked up a few more skills, and became an **Enterprise AI-FDE**. I help companies put AI to work and digitize their operations. That’s presales, account management, implementation, tech support, and ongoing coaching rolled into one shiny new title. Think “premium contractor” meets “personal concierge.”
 
-喜欢暗色主题、动态效果和液态玻璃。遇到特别丝滑的转场，我会再点一次按钮，就为了多看一遍。自己做东西，**视效必须排第一，性能排第二。**
+I love dark themes, motion design, and Liquid Glass. If a transition is smooth enough, I’ll click the button again just to watch it. When I build something, **visuals come first. Performance comes second.**
 
-新技术一出来就想尝鲜，乐意冲在前面当小白鼠。2022年就开始折腾AI了，天天刷前沿资讯，最爱看Opus和GPT神仙打架。轮到自己选模型，还是得看性价比。
+I love being the guinea pig for new tech. I’ve been experimenting with AI since 2022 and follow the news daily. My favorite spectator sport is watching Opus and GPT go head-to-head. When I pick a model for myself, I still want the best bang for my buck.
 
 </td></tr>
 <tr><td>
 
-### 🏢 我在做什么
+### 🏢 What I do
 
-当前企业连锁零售行业需要做很多自研系统、数据可视化、ERP进销存系统、AI外呼系统。
+I work on digital transformation and AI adoption in chain retail.
 
-### 技能与工具
+Retail chains need a lot of in-house software, from data visualization and ERP systems for purchasing, sales, and inventory to AI-powered outbound calling.
+
+I built an internal workspace that collects data from multiple systems, reconciles records automatically, visualizes business performance, generates reports, and sends notifications.
+
+I’m exploring how AI agents, Skills, and the Model Context Protocol (MCP) can take repetitive work off people’s hands in everyday business operations.
+
+At work and at home, I like building my own tools to solve the problems I run into.
+
+### Skills and tools
 
 <p align="center">
   <img src="profile/icons/html.svg" alt="HTML5" title="HTML5" width="44" height="44">
@@ -59,7 +68,7 @@ FPS技术力MAX，曾经在某老牌射击游戏里6次打进排行榜前百。
   <img src="profile/icons/vscode.svg" alt="Visual Studio Code" title="Visual Studio Code" width="44" height="44">
   <img src="profile/icons/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="44" height="44">
   <img src="profile/icons/pr.svg" alt="Adobe Premiere Pro" title="Adobe Premiere Pro" width="44" height="44">
-  <img src="profile/icons/jianying.png" alt="剪映" title="剪映" width="44" height="44">
+  <img src="profile/icons/jianying.png" alt="Jianying (CapCut)" title="Jianying (CapCut)" width="44" height="44">
   <img src="profile/icons/codex.svg" alt="OpenAI Codex" title="OpenAI Codex" width="44" height="44">
   <img src="profile/icons/claudecode.svg" alt="Claude Code" title="Claude Code" width="44" height="44">
 </p>
@@ -67,38 +76,38 @@ FPS技术力MAX，曾经在某老牌射击游戏里6次打进排行榜前百。
 </td></tr>
 <tr><td>
 
-### 🛠️ 我做的项目 [更多项目↗](https://github.com/HuaHua-Technophile?tab=repositories)
+### 🛠️ My projects [More projects ↗](https://github.com/HuaHua-Technophile?tab=repositories)
 
-- **[图枝 PicBranch](https://github.com/HuaHua-Technophile/PicBranch)** · 漫画按卷分在不同文件夹里，我想选一次目录就能翻到最后一页，于是做了图枝。在安卓手机上能连着看本机和NAS里的图片，下次打开还能接着读。
-- **[AI模型性价比排行榜](https://pareto.hua31.com/)** · 喜欢AI，尤其看重性价比。两个模型分数差不多，跑完同一个任务各要花多少钱？我把评测分数和单次任务成本画在了一张图上。
-- **[纯黑OLED主题](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme)** · 把VS Code背景调成纯黑，保留Dark 2026原有的语法配色。
+- **[PicBranch](https://github.com/HuaHua-Technophile/PicBranch)** · I wanted to open one folder and read straight through every volume of a manga. PicBranch lets me do that on Android, with images on my phone or NAS, and remembers where I left off.
+- **[AI Model Price–Performance Explorer](https://pareto.hua31.com/)** · When two models score about the same, what does each cost to finish the same job? I put benchmark scores and cost per task on one chart.
+- **[Pure Black OLED Theme](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme)** · A true black background for VS Code with the original syntax colors from Dark 2026.
 
-### 🕳️ 未填完的坑
+### 🕳️ Loose ends
 
-- **[PicLoom 生图工作台](https://github.com/HuaHua-Technophile/PicLoom_Super-image-playground)** · Windows原型已经公开，能用自己的API管理提示词、参考图和生成任务。接下来继续完善，再补上开源许可。
-- **搜索引擎双栏排版＋去广告脚本** · 想让搜索结果在宽屏上排成两栏，顺手把广告也清掉。
+- **[PicLoom](https://github.com/HuaHua-Technophile/PicLoom_Super-image-playground)** · A public Windows prototype for managing prompts, reference images, and image generation jobs with your own API. I still need to polish it and add an open-source license.
+- **Two-column search with ad blocking** · A userscript to make better use of wide screens and clear ads out of search results.
 
 </td></tr>
 </table>
 
-## 📝 最新博文 [全部文章↗](https://hua31.com/) · [订阅RSS↗](https://hua31.com/rss.xml)
+## 📝 Latest posts [All posts ↗](https://hua31.com/) · [RSS ↗](https://hua31.com/rss.xml)
 
 <!-- blog:start -->
 
-- 2026-12-22 · [模型被路由到别处了吗？我用定时任务配合 Dubias 每小时测一次](https://hua31.com/posts/dubias-model-routing)
-- 2026-12-19 · [如何同时适配 Dark Reader 和 Chrome 强制深色模式？](https://hua31.com/posts/chrome-auto-dark-theme-dark-reader)
-- 2026-12-15 · [三个 RSS 源转发同一条 Codex 额度消息，怎么只提醒一次？](https://hua31.com/posts/codex-rss-deduplication)
-- 2026-12-14 · [远程桌面连不上怎么办？从本机到异地逐层排查 Windows 连接](https://hua31.com/posts/remote-connection-troubleshooting)
-- 2026-12-14 · [Tailscale 异地远控绕到旧金山，怎样确认香港 Peer Relay 生效？](https://hua31.com/posts/tailscale-peer-relay)
+- 2026-12-22 · [Is my model being rerouted? How I check every hour with Dubias](https://hua31.com/posts/dubias-model-routing)
+- 2026-12-19 · [How to support both Dark Reader and Chrome Auto Dark Mode](https://hua31.com/posts/chrome-auto-dark-theme-dark-reader)
+- 2026-12-15 · [Three RSS feeds, one Codex quota announcement. How do you send just one alert?](https://hua31.com/posts/codex-rss-deduplication)
+- 2026-12-14 · [Troubleshooting Windows Remote Desktop from the local machine to a remote network](https://hua31.com/posts/remote-connection-troubleshooting)
+- 2026-12-14 · [Tailscale took a detour through San Francisco. How do I verify the Hong Kong peer relay?](https://hua31.com/posts/tailscale-peer-relay)
 
 <!-- blog:end -->
 
-### 📊 GitHub统计 <!-- totals:start -->个人作品 **28** 个星标 · 开源贡献版图 **15,131** 个星标<!-- totals:end -->
+### 📊 GitHub stats <!-- totals:start -->My projects **28** stars · Projects I’ve contributed to **15,132** stars<!-- totals:end -->
 
 <div align="center">
-  <img width="100%" src="profile/overview.svg" alt="加入 GitHub 的年数和个人活动">
-  <img width="100%" src="profile/languages-radar.svg" alt="左侧为公开非 Fork 仓库的代码语言占比，右侧为近一年五类贡献次数的雷达图">
-  <img width="100%" src="profile/repositories.svg" alt="公开仓库及版本发布统计">
-  <img width="100%" src="profile/metrics.svg" alt="Metrics 开源协作统计，展示公开仓库的 PR 合并率与议题关闭率">
-  <img width="100%" src="profile/skyline.svg" alt="年度贡献天际线 · 星环轨道">
+  <img width="100%" src="profile/en/overview.svg" alt="Time on GitHub and personal activity">
+  <img width="100%" src="profile/en/languages-radar.svg" alt="Languages by code size in public non-fork repositories and contributions over the past year">
+  <img width="100%" src="profile/en/repositories.svg" alt="Public repository and release statistics">
+  <img width="100%" src="profile/en/metrics.svg" alt="Pull request merge and issue closure rates across public repositories">
+  <img width="100%" src="profile/en/skyline.svg" alt="Annual contributions in seven orbits">
 </div>

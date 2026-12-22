@@ -73,7 +73,7 @@ def personal_total(get=api):
     raise ValueError("Repository pagination incomplete")
 
 
-def update(document, rows, own):
+def update(document, rows, own, english=False):
     start, end = "<!-- stars:start -->", "<!-- stars:end -->"
     if document.count(start) != 1 or document.count(end) != 1 or document.index(start) > document.index(end):
         raise ValueError("Expected exactly one star summary")
@@ -81,21 +81,27 @@ def update(document, rows, own):
 
     combined = own + total
     short = f"{combined / 1000:.1f}K" if combined >= 1000 else str(combined)
-    label = "开源共建贡献"
+    label = "Open source" if english else "开源共建贡献"
     url = f"https://img.shields.io/badge/{quote(label)}-{quote('★ ' + short)}-7250bd?style=flat-square"
-    badge = f'<img alt="{label} {combined:,} Stars" title="个人作品与外部项目合计 {combined:,} 个星标" src="{url}">'
+    title = (f"{combined:,} stars across my projects and projects I contributed to"
+             if english else f"个人作品与外部项目合计 {combined:,} 个星标")
+    badge = f'<img alt="{label} {combined:,} Stars" title="{title}" src="{url}">'
     document = document.split(start)[0] + start + badge + end + document.split(end)[1]
     left, right = "<!-- totals:start -->", "<!-- totals:end -->"
     if document.count(left) != 1 or document.count(right) != 1 or document.index(left) > document.index(right):
         raise ValueError("Expected exactly one numeric star summary")
     summary = f"个人作品 **{own:,}** 个星标 · 开源贡献版图 **{total:,}** 个星标"
+    if english:
+        summary = f"My projects **{own:,}** stars · Projects I’ve contributed to **{total:,}** stars"
     return document.split(left)[0] + left + summary + right + document.split(right)[1]
 
 
 if __name__ == "__main__":
-    original = README.read_bytes().decode("utf-8")
     rows = collect()
-    updated = update(original, rows, personal_total())
-    if updated != original:
-        README.write_bytes(updated.encode("utf-8"))
+    own = personal_total()
+    for path in (README, README.with_name("README_CN.md")):
+        original = path.read_bytes().decode("utf-8")
+        updated = update(original, rows, own, english=path == README)
+        if updated != original:
+            path.write_bytes(updated.encode("utf-8"))
     print(f"{len(rows)} repositories, {sum(n for n, _ in rows):,} stars")
