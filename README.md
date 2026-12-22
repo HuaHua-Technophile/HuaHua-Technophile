@@ -3,7 +3,8 @@
 <div align="center">
   <img src="profile/hello.svg" width="520" alt="你好，我是花花！">
   <br>
-  <a href="https://pareto.hua31.com/"><img alt="AI 模型性价比排行榜" src="https://img.shields.io/badge/AI-%E6%A8%A1%E5%9E%8B%E6%80%A7%E4%BB%B7%E6%AF%94%E6%8E%92%E8%A1%8C%E6%A6%9C-087c90?style=flat-square"></a>
+  <a href="https://hua31.com/"><img alt="个人博客" src="https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-hua31.com-7250bd?style=flat-square"></a>
+  <a href="mailto:feedback@hua31.com"><img alt="邮箱 feedback@hua31.com" src="https://img.shields.io/badge/%E9%82%AE%E7%AE%B1-feedback%40hua31.com-087c90?style=flat-square"></a>
   <a href="https://github.com/HuaHua-Technophile?tab=followers"><img alt="GitHub 关注者" src="https://img.shields.io/github/followers/HuaHua-Technophile?label=%E5%85%B3%E6%B3%A8%E8%80%85&amp;style=flat-square&amp;color=805ad5"></a>
   <img alt="主页访问量" src="https://komarev.com/ghpvc/?username=HuaHua-Technophile&amp;label=%20%20%20%20%E8%AE%BF%E9%97%AE%E9%87%8F%20%20%20%20&amp;color=7550b7&amp;style=flat-square">
   <br><br>
@@ -56,19 +57,16 @@
 </td></tr>
 <tr><td>
 
-### 🛠️ 我做的项目
+### 🛠️ 我做的项目　<sub>[更多项目 ↗](https://github.com/HuaHua-Technophile?tab=repositories)</sub>
 
 - **[图枝 PicBranch](https://github.com/HuaHua-Technophile/PicBranch)** · 在安卓手机上跨文件夹连续浏览本机和 NAS 里的图片，读到哪一页，下次就从哪一页继续。
 - **[AI 模型性价比排行榜](https://pareto.hua31.com/)** · 把评测分数和单次任务成本放在同一张图里，看看多花的钱能换来多少性能提升。
 - **[纯黑 OLED 主题](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme)** · 把 VS Code 背景调成纯黑，保留 Dark 2026 原有的语法配色。
-- **[课镖客 CourseGuard](https://github.com/HuaHua-Technophile/CourseGuard)** · 在微信里切换多份课表，每节课的上下课时间都能自己设。
-
-[更多项目 ↗](https://github.com/HuaHua-Technophile?tab=repositories)
 
 </td></tr>
 </table>
 
-## 📝 最新博文
+## 📝 最新博文　<sub>[全部文章 ↗](https://hua31.com/) · [订阅 RSS ↗](https://hua31.com/rss.xml)</sub>
 
 <!-- blog:start -->
 
@@ -80,15 +78,7 @@
 
 <!-- blog:end -->
 
-[全部文章 ↗](https://hua31.com/) · [订阅 RSS ↗](https://hua31.com/rss.xml)
-
-## 📊 GitHub 统计
-
-<!-- stars:start -->
-
-个人项目 **28 个星标**　·　参与贡献的外部项目 **15,131 个星标**
-
-<!-- stars:end -->
+## 📊 GitHub 统计　<!-- stars:start --><a href="https://github.com/HuaHua-Technophile?tab=repositories"><img alt="个人仓库 Star 28" title="个人仓库 Star 28" src="https://img.shields.io/badge/%E4%B8%AA%E4%BA%BA%E4%BB%93%E5%BA%93%20Star-28-7250bd?style=flat-square"></a> <img alt="参与贡献的外部项目 Star 15,131" title="参与贡献的外部项目 Star 15,131" src="https://img.shields.io/badge/%E5%8F%82%E4%B8%8E%E8%B4%A1%E7%8C%AE%E7%9A%84%E5%A4%96%E9%83%A8%E9%A1%B9%E7%9B%AE%20Star-15.1K-087c90?style=flat-square"><!-- stars:end -->
 
 <div align="center">
   <img width="49%" src="profile/overview.svg" alt="加入 GitHub 的年数和个人活动">
@@ -97,10 +87,6 @@
   <img width="100%" src="profile/repositories.svg" alt="公开仓库及版本发布统计">
   <br><br>
   <img width="100%" src="profile/metrics.svg" alt="Metrics 开源协作统计，展示公开仓库的 PR 合并率与议题关闭率">
-  <br><br>
-  <img width="100%" src="profile/streak.svg" alt="过去一年的活跃天数与连续贡献天数">
-  <br><br>
-  <img width="100%" src="profile/activity.svg" alt="最近 31 天的每日贡献">
   <br><br>
   <img width="100%" src="profile/skyline.svg" alt="年度贡献天际线 · 星环轨道">
 </div>

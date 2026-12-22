@@ -4,7 +4,7 @@ import re
 import subprocess
 import time
 from pathlib import Path
-from urllib.parse import urlencode
+from urllib.parse import quote, urlencode
 
 USER = "HuaHua-Technophile"
 README = Path(__file__).resolve().parent / "README.md"
@@ -78,10 +78,17 @@ def update(document, rows, own):
     if document.count(start) != 1 or document.count(end) != 1 or document.index(start) > document.index(end):
         raise ValueError("Expected exactly one star summary")
     total = sum(count for count, _ in rows)
-    summary = f"个人项目 **{own:,} 个星标**　·　参与贡献的外部项目 **{total:,} 个星标**"
-    newline = "\r\n" if "\r\n" in document else "\n"
-    return (document.split(start)[0] + start + newline*2 + summary
-            + newline*2 + end + document.split(end)[1])
+
+    def badge(label, count, color):
+        short = f"{count / 1000:.1f}K" if count >= 1000 else str(count)
+        url = f"https://img.shields.io/badge/{quote(label)}-{short}-{color}?style=flat-square"
+        return f'<img alt="{label} {count:,}" title="{label} {count:,}" src="{url}">'
+
+    personal = badge("个人仓库 Star", own, "7250bd")
+    upstream = badge("参与贡献的外部项目 Star", total, "087c90")
+    return (document.split(start)[0] + start
+            + f'<a href="https://github.com/{USER}?tab=repositories">{personal}</a> '
+            + upstream + end + document.split(end)[1])
 
 
 if __name__ == "__main__":

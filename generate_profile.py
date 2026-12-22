@@ -52,40 +52,6 @@ def save(name, width, height, title, body, bg=True):
     (OUT / (name + ".svg")).write_text(svg, encoding="utf-8")
 
 
-def calendar(days):
-    values = [d["contributionCount"] for d in days]
-    run = longest = 0
-    for v in values:
-        run = run + 1 if v else 0
-        longest = max(longest, run)
-    body = []
-    for i, (label, value) in enumerate([("活跃天数", sum(v > 0 for v in values)),
-                                        ("当前连续贡献天数", run), ("最长连续贡献天数", longest)]):
-        x = 170 + 340*i
-        body.append(text(x, 65, value, 49, PALETTE[i], 700, "middle"))
-        body.append(text(x, 102, label, 22, "#dde1f3", 500, "middle"))
-    body.append('<path d="M340 27v79M680 27v79" stroke="#403657"/>')
-    save("streak", 1020, 130, "过去一年的活跃与连续贡献天数", body)
-
-    recent = values[-31:]
-    peak = max(1, max(recent))
-    body = [text(36, 44, "每日贡献", 26, CYAN, 700),
-            text(975, 44, f"近 31 天共 {sum(recent):,} 次", 22, "#dee2f8", 500, "end")]
-    for i in range(3):
-        y = 224 - 72*i
-        body.append(f'<path d="M80 {y}H972" stroke="#34314b"/>')
-        body.append(text(63, y+6, f"{peak*i/2:g}", 17, "#bac2dc", 500, "end"))
-    pts = [(80 + i*29.7, round(224 - v*144/peak, 2)) for i, v in enumerate(recent)]
-    path = "M" + " L".join(f"{x:.1f} {y}" for x, y in pts)
-    body += [f'<path d="{path} V224 H80Z" fill="url(#shine)" opacity=".12"/>',
-             f'<path d="{path}" stroke="url(#shine)" stroke-width="4" stroke-linejoin="round" fill="none"/>']
-    for i, (x, y) in enumerate(pts):
-        body.append(f'<circle cx="{x:.1f}" cy="{y}" r="4" fill="#ebedff"/>')
-        if i % 5 == 0:
-            body.append(text(round(x), 258, days[i-31]["date"][5:], 17, "#bac2dc", 500, "middle"))
-    save("activity", 1020, 278, "最近 31 天的每日贡献", body)
-
-
 def cards(user):
     repos = user["repositories"]
     assert len(repos["nodes"]) == repos["totalCount"] > 0
@@ -193,5 +159,4 @@ if __name__ == "__main__":
     days = [d for w in cal["weeks"] for d in w["contributionDays"]]
     assert len(days) >= 365 and sum(d["contributionCount"] for d in days) == cal["totalContributions"]
     cards(user)
-    calendar(days)
     graphics(days)
