@@ -33,7 +33,7 @@ jobs:
           user: ${{ github.repository_owner }}
           token: ${{ github.token }}
           template: classic
-          base: header, activity, community, repositories, metadata
+          base: header, activity, repositories, metadata
           repositories_affiliations: owner
           repositories_forks: no
           config_timezone: Asia/Shanghai

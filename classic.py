@@ -32,17 +32,12 @@ def render(svg, repos):
         (r"Joined GitHub (\d+) years? ago", r"加入 GitHub 已有 \1 年"),
         (r"Followed by (\d+) users?", r"\1 位关注者"),
         (r"Contributed to (\d+) repositor(?:y|ies)", r"参与贡献 \1 个仓库"),
-        ("Activity", "个人活动"), ("Community stats", "社区互动"),
+        ("Activity", "个人活动"),
         (r"(\d+) Commits?", r"\1 次提交"),
         (r"(\d+) Pull requests? reviewed", r"审查了 \1 个 PR"),
         (r"(\d+) Pull requests? opened", r"发起了 \1 个 PR"),
         (r"(\d+) Issues? opened", r"提出了 \1 个议题"),
         (r"(\d+) issue comments?", r"发表了 \1 条议题评论"),
-        (r"Member of (\d+) organizations?", r"加入了 \1 个组织"),
-        (r"Following (\d+) users?", r"关注了 \1 位用户"),
-        (r"Sponsoring (\d+) repositor(?:y|ies)", r"赞助了 \1 个项目"),
-        (r"Starred (\d+) repositor(?:y|ies)", r"给 \1 个仓库加了星标"),
-        (r"Watching (\d+) repositor(?:y|ies)", r"订阅了 \1 个仓库"),
         (r"\d+ Repositor(?:y|ies)", f"{len(rows)} 个公开仓库"),
         (r"(?:No license preference|Prefers .*)", f"{mit} 个仓库采用 MIT 协议"),
         (r"\d+ Releases?", f"发布了 {sum(r['releases']['totalCount'] for r in rows)} 个版本"),
@@ -69,7 +64,7 @@ def render(svg, repos):
         return match[0]
 
     svg = re.sub(r"(?<=>)[^<>]+(?=<)", translate, svg)
-    if not all(key in svg for key in ("个人活动", "社区互动", "个公开仓库", "个版本", "获得 ", "MiB")):
+    if not all(key in svg for key in ("个人活动", "个公开仓库", "个版本", "获得 ", "MiB")):
         raise ValueError("Unexpected Metrics layout")
     if re.search(r"<script|<iframe|\son\w+=|(?:href|src)=[\"']https?:", svg, re.I):
         raise ValueError("Unexpected active content")
@@ -77,7 +72,23 @@ def render(svg, repos):
     svg, removed = re.subn(r'[ \t]*<h1 class="field">.*?</h1>\n?', '', svg, count=1, flags=re.S)
     if not removed:
         raise ValueError("Unexpected Metrics header")
-    svg = re.sub(r'(<svg [^>]*?height=")(\d+)"', lambda m: m[1] + str(int(m[2]) + 15) + '"', svg, count=1)
+    # Retain just the activity and owned-repository columns, including their icons.
+    start = svg.index('<section class="largeable largeable-inline-flex">')
+    end = svg.index('<footer>', start)
+    headings = re.split(r'(<h2 class="field">.*?</h2>)', svg[start:end], flags=re.S)
+    columns = []
+    for title, content in zip(headings[1::2], headings[2::2]):
+        if "个人活动" not in title and "个公开仓库" not in title:
+            continue
+        fields = re.findall(r'<div class="field">.*?</div>', content, re.S)
+        if not fields:
+            raise ValueError("Missing Metrics fields")
+        columns.append("<section>" + title + "".join(fields) + "</section>")
+    if len(columns) != 2:
+        raise ValueError("Expected activity and repositories")
+    svg = (svg[:start] + '<section class="largeable largeable-inline-flex"><div class="row">'
+           + "".join(columns) + "</div></section>\n" + svg[end:])
+    svg = re.sub(r'(<svg [^>]*?height=")\d+"', r'\g<1>310"', svg, count=1)
     ET.fromstring(svg)
     return svg
 
