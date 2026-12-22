@@ -29,7 +29,7 @@
 
 I’ve spent years training for my big debut in computer science. My talents include singing, dancing, rapping, and table tennis.
 
-I’m a visual creature, so I got my start in frontend development. Then I studied graphic design until I’d perfected the discerning gaze of the old man squinting at his phone on the subway.
+I’m a visual creature, so I got my start in frontend development. Then I studied graphic design and finally learned just how bad my taste is. Now I look at my own designs like that old guy in the subway meme squinting at his phone.
 
 I went full stack, picked up a few more skills, and became an **Enterprise AI-FDE**. I help companies put AI to work and digitize their operations. That’s presales, account management, implementation, tech support, and ongoing coaching rolled into one shiny new title. Think “premium contractor” meets “personal concierge.”
 
