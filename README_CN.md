@@ -5,12 +5,12 @@
 </div>
 
 <div align="center">
+  <a href="https://github.com/HuaHua-Technophile"><img alt="English" src="https://img.shields.io/badge/English-6252ac?style=flat-square"></a>
   <a href="https://hua31.com/"><img alt="个人博客" src="https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-hua31.com-7250bd?style=flat-square"></a>
   <a href="mailto:feedback@hua31.com"><img alt="邮箱 feedback@hua31.com" src="https://img.shields.io/badge/%E9%82%AE%E7%AE%B1-feedback%40hua31.com-087c90?style=flat-square"></a>
   <a href="https://github.com/HuaHua-Technophile?tab=followers"><img alt="GitHub 关注者" src="https://img.shields.io/github/followers/HuaHua-Technophile?label=%E5%85%B3%E6%B3%A8%E8%80%85&amp;style=flat-square&amp;color=805ad5"></a>
   <img alt="主页访问量" src="https://komarev.com/ghpvc/?username=HuaHua-Technophile&amp;label=%20%20%20%20%E8%AE%BF%E9%97%AE%E9%87%8F%20%20%20%20&amp;color=7550b7&amp;style=flat-square">
   <!-- stars:start --><img alt="开源共建贡献 15,160 Stars" title="个人作品与外部项目合计 15,160 个星标" src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90%E5%85%B1%E5%BB%BA%E8%B4%A1%E7%8C%AE-%E2%98%85%2015.2K-7250bd?style=flat-square"><!-- stars:end -->
-  <a href="https://github.com/HuaHua-Technophile"><img alt="English" src="https://img.shields.io/badge/English-6252ac?style=flat-square"></a>
 </div>
 
 <div align="center">

@@ -5,12 +5,12 @@
 </div>
 
 <div align="center">
+  <a href="https://github.com/HuaHua-Technophile/HuaHua-Technophile/blob/main/README_CN.md"><img alt="中文版本" src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87%E7%89%88%E6%9C%AC-6252ac?style=flat-square"></a>
   <a href="https://hua31.com/"><img alt="Personal blog" src="https://img.shields.io/badge/Blog-hua31.com-7250bd?style=flat-square"></a>
   <a href="mailto:feedback@hua31.com"><img alt="Email feedback@hua31.com" src="https://img.shields.io/badge/Email-feedback%40hua31.com-087c90?style=flat-square"></a>
   <a href="https://github.com/HuaHua-Technophile?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/HuaHua-Technophile?label=Followers&amp;style=flat-square&amp;color=805ad5"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=HuaHua-Technophile&amp;label=Views&amp;color=7550b7&amp;style=flat-square">
   <!-- stars:start --><img alt="Open source 15,160 Stars" title="15,160 stars across my projects and projects I contributed to" src="https://img.shields.io/badge/Open%20source-%E2%98%85%2015.2K-7250bd?style=flat-square"><!-- stars:end -->
-  <a href="https://github.com/HuaHua-Technophile/HuaHua-Technophile/blob/main/README_CN.md"><img alt="中文" src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-6252ac?style=flat-square"></a>
 </div>
 
 <div align="center">
