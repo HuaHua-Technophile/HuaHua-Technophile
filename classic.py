@@ -74,7 +74,7 @@ def render(svg, repos):
     if re.search(r"<script|<iframe|\son\w+=|(?:href|src)=[\"']https?:", svg, re.I):
         raise ValueError("Unexpected active content")
     # The profile already shows the name and avatar above this card.
-    svg, removed = re.subn(r'<h1 class="field">.*?</h1>', '', svg, count=1, flags=re.S)
+    svg, removed = re.subn(r'[ \t]*<h1 class="field">.*?</h1>\n?', '', svg, count=1, flags=re.S)
     if not removed:
         raise ValueError("Unexpected Metrics header")
     svg = re.sub(r'(<svg [^>]*?height=")(\d+)"', lambda m: m[1] + str(int(m[2]) + 15) + '"', svg, count=1)
