@@ -58,19 +58,36 @@ def collect(get=api):
     return sorted(rows.values(), reverse=True)
 
 
-def update(document, rows):
+def personal_total(get=api):
+    # Count public non-fork repositories owned by this account only.
+    result = {}
+    for page in range(1, 101):
+        items = get(f"users/{USER}/repos?type=owner&sort=full_name&per_page=100&page={page}")
+        for repo in items:
+            if not repo["private"] and not repo["fork"] and repo["owner"]["login"].lower() == USER.lower():
+                result[repo["id"]] = repo["stargazers_count"]
+        if len(items) < 100:
+            if not result:
+                raise ValueError("Empty repository list")
+            return sum(result.values())
+    raise ValueError("Repository pagination incomplete")
+
+
+def update(document, rows, own):
+    start, end = "<!-- stars:start -->", "<!-- stars:end -->"
+    if document.count(start) != 1 or document.count(end) != 1 or document.index(start) > document.index(end):
+        raise ValueError("Expected exactly one star summary")
     total = sum(count for count, _ in rows)
-    pattern = r"(<!-- stars:start -->\s*)\*\*[0-9,]+ 个星标\*\*(\s*<!-- stars:end -->)"
-    result, matches = re.subn(pattern, rf"\g<1>**{total:,} 个星标**\g<2>", document)
-    if matches != 1:
-        raise ValueError("Expected exactly one star total")
-    return result
+    summary = f"个人项目 **{own:,} 个星标**　·　参与贡献的外部项目 **{total:,} 个星标**"
+    newline = "\r\n" if "\r\n" in document else "\n"
+    return (document.split(start)[0] + start + newline*2 + summary
+            + newline*2 + end + document.split(end)[1])
 
 
 if __name__ == "__main__":
     original = README.read_bytes().decode("utf-8")
     rows = collect()
-    updated = update(original, rows)
+    updated = update(original, rows, personal_total())
     if updated != original:
         README.write_bytes(updated.encode("utf-8"))
     print(f"{len(rows)} repositories, {sum(n for n, _ in rows):,} stars")

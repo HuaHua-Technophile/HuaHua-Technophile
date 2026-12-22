@@ -3,7 +3,6 @@
 <div align="center">
   <img src="profile/hello.svg" width="520" alt="你好，我是花花！">
   <br>
-  <a href="https://hua31.com/"><img alt="个人博客" src="https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-hua31.com-7250bd?style=flat-square"></a>
   <a href="https://pareto.hua31.com/"><img alt="AI 模型性价比排行榜" src="https://img.shields.io/badge/AI-%E6%A8%A1%E5%9E%8B%E6%80%A7%E4%BB%B7%E6%AF%94%E6%8E%92%E8%A1%8C%E6%A6%9C-087c90?style=flat-square"></a>
   <a href="https://github.com/HuaHua-Technophile?tab=followers"><img alt="GitHub 关注者" src="https://img.shields.io/github/followers/HuaHua-Technophile?label=%E5%85%B3%E6%B3%A8%E8%80%85&amp;style=flat-square&amp;color=805ad5"></a>
   <img alt="主页访问量" src="https://komarev.com/ghpvc/?username=HuaHua-Technophile&amp;label=%E8%AE%BF%E9%97%AE%E9%87%8F&amp;color=7550b7&amp;style=flat-square">
@@ -14,8 +13,6 @@
   </picture>
 </div>
 
-## 🙋 你好
-
 <table>
 <tr><td>
 
@@ -23,9 +20,7 @@
 
 <img align="right" width="88" alt="花花" src="https://avatars.githubusercontent.com/u/86878272?v=4">
 
-**FPS 技术力 MAX** · **动效狂热者** · **液态玻璃拥护者**
-
-纯种视觉动物，极其偏好暗色模式、液态玻璃和各种视觉效果。遇到特别丝滑的转场，我会再点一次按钮，就为了多看一遍。
+做界面时，我最喜欢琢磨暗色背景下的玻璃质感。遇到特别丝滑的转场，我会再点一次按钮，就为了多看一遍。
 
 喜欢 AI，尤其看重性价比。两个模型的评测分数差不多，我更想知道，跑完同一个任务，各要花多少钱？
 
@@ -34,7 +29,7 @@
 
 ### 🏢 我在做什么
 
-**前端开发 · 平面设计 · 企业 FDE（前线部署工程师）**
+我在做企业数字化工作台，把同事每天要看的报表放在一起，让程序自动核对数据、发送提醒。我也在尝试用 AI 减少日常工作里的重复操作。
 
 我喜欢自己写工具解决问题。漫画按卷分在不同的文件夹里，我想只选一次上级目录，就能从第一卷一直翻到最后一页。于是就有了图枝。
 
@@ -68,7 +63,7 @@
 - **[纯黑 OLED 主题](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme)** · 把 VS Code 背景调成纯黑，保留 Dark 2026 原有的语法配色。
 - **[课镖客 CourseGuard](https://github.com/HuaHua-Technophile/CourseGuard)** · 在微信里切换多份课表，每节课的上下课时间都能自己设。
 
-[我的博客 ↗](https://hua31.com/) · [更多项目 ↗](https://github.com/HuaHua-Technophile?tab=repositories)
+[更多项目 ↗](https://github.com/HuaHua-Technophile?tab=repositories)
 
 </td></tr>
 </table>
@@ -89,6 +84,12 @@
 
 ## 📊 GitHub 统计
 
+<!-- stars:start -->
+
+个人项目 **28 个星标**　·　参与贡献的外部项目 **15,130 个星标**
+
+<!-- stars:end -->
+
 <div align="center">
   <img width="49%" src="profile/overview.svg" alt="GitHub 个人概览与年度贡献统计">
   <img width="49%" src="profile/languages.svg" alt="个人公开非 Fork 仓库的代码语言占比">
@@ -101,11 +102,3 @@
   <br><br>
   <img width="100%" src="profile/skyline.svg" alt="过去一年的 3D 贡献图">
 </div>
-
-### ⭐ 我参与的项目 · 星标总数
-
-<!-- stars:start -->
-
-**15,130 个星标**
-
-<!-- stars:end -->
