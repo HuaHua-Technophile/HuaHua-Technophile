@@ -2,7 +2,7 @@
 from collections import Counter
 from datetime import date
 from html import escape
-from math import sqrt
+from math import cos, sin, sqrt, tau
 from pathlib import Path
 import json
 import subprocess
@@ -107,23 +107,57 @@ def cards(user):
         left += 440*share
     save("languages", 500, 334, "公开非 Fork 仓库的代码语言占比", body)
 
+def draw_orbits(days, cells, width, maximum):
+    cyan, violet, ice = "#6cf6ff", "#e488ff", "#e7f5ff"
+    body = ['<defs><linearGradient id="night" x2="1" y2="1">'
+            '<stop stop-color="#221539"/><stop offset="1" stop-color="#040312"/></linearGradient>'
+            '<radialGradient id="halo"><stop stop-color="#e488ff" stop-opacity=".2"/>'
+            '<stop offset="1" stop-color="#e488ff" stop-opacity="0"/></radialGradient>'
+            '<filter id="blur" x="-150%" y="-200%" width="400%" height="500%">'
+            '<feGaussianBlur stdDeviation="6"/></filter></defs>'
+            '<rect width="1020" height="365" rx="22" fill="url(#night)"/>'
+            '<ellipse cx="840" cy="213" rx="210" ry="115" fill="url(#halo)"/>']
+    for i in range(1, 140):
+        body.append(f'<circle cx="{i*133.749%1000+9:.2f}" cy="{90+i*i*3.921%204:.2f}" '
+                    f'r="{1 if i%4 == 0 else .65}" fill="{ice}" opacity="{.16+i%5*.1:.2f}"/>')
+    points = []
+    for weekday in range(7):
+        rx, ry = 218+37*weekday, 52+9*weekday
+        body.append(f'<ellipse cx="517" cy="217" rx="{rx}" ry="{ry}" '
+                    f'fill="none" stroke="{violet}" opacity=".24"/>')
+        for week in range(width):
+            if (week, weekday) not in cells:
+                continue
+            angle = tau*week/width - .9
+            x, y = 517 + rx*cos(angle), 217 + ry*sin(angle)
+            points.append((y, x, cells[week, weekday]))
+    for y, x, n in sorted(points):
+        h = min(7 + 108*sqrt(n/maximum), y-15) if n else 0
+        if x < 300 or x > 794:
+            h = min(h, y-92)
+        if abs(x-517) < 89 and y > 217:
+            h = min(h, y-256)
+        color = ice if n > 20 else violet if n > 5 else cyan if n else "#463560"
+        body.append(f'<g transform="translate({x:.2f} {y:.2f})" fill="{color}"><title>{n}</title>')
+        if n:
+            body.append(f'<ellipse cy="{-h:.2f}" rx="8" ry="5" opacity=".55" filter="url(#blur)"/>'
+                        f'<path d="M0 3l-6-3v-{h:.2f}l6 3Z" opacity=".48"/>'
+                        f'<path d="M0 3l6-3v-{h:.2f}l-6 3Z" opacity=".78"/>')
+        body.append(f'<path d="M0 {-h-3:.2f}l6 3-6 3-6-3Z"/></g>')
+    body += [text(517, 218, f"{sum(cells.values()):,}", 46, ice, 700, "middle"),
+             text(517, 245, "次贡献", 19, cyan, 500, "middle"),
+             text(35, 45, "年度贡献天际线", 27, cyan, 700),
+             text(35, 76, (days[0]["date"] + "  —  " + days[-1]["date"]).replace("-", "."), 18, "#b7bfd9"),
+             text(982, 45, "HUAHUA", 25, violet, 700, "end")]
+    save("skyline", 1020, 365, "星环轨道 · 从内到外依次为周日至周六，每个点代表一天", body, False)
+
+
 def graphics(days):
     maximum = max(1, max(d["contributionCount"] for d in days))
     offset = (date.fromisoformat(days[0]["date"]).weekday()+1) % 7
     cells = {divmod(i+offset, 7): d["contributionCount"] for i, d in enumerate(days)}
     width = max(x for x, _ in cells)+1
-    body = [text(35, 45, "年度贡献天际线", 26, CYAN, 700),
-            text(985, 45, f'共 {sum(cells.values()):,} 次贡献', 24, LILAC, 700, "end"),
-            text(35, 77, days[0]["date"] + "   —   " + days[-1]["date"], 18, "#b7bfd9")]
-    for (x, y), n in cells.items():
-        h = round(110 * sqrt(n / maximum)) + 2
-        color = PALETTE[min(4, int(5*sqrt(n/maximum)))] if n else "#2a3049"
-        px, py = 144 + 16*(x-y), 163 + 3*(x+y)
-        body.append(f'<g transform="translate({px} {py})" fill="{color}"><title>{n}</title>'
-                    f'<path d="M-7 0l7 3v-{h}l-7-3Z" opacity=".5"/>'
-                    f'<path d="M7 0l-7 3v-{h}l7-3Z" opacity=".8"/>'
-                    f'<path d="M-7 -{h}l7 3 7-3-7-3Z"/></g>')
-    save("skyline", 1020, 365, "每列代表一天，高度按贡献次数的平方根缩放", body)
+    draw_orbits(days, cells, width, maximum)
     # Follow adjacent days in a continuous zigzag. Fade each square as the head passes.
     route = [(x, y) for x in range(width) for y in (range(7) if x%2 == 0 else range(6,-1,-1))]
     path = "M" + " L".join(f"{x*18} {y*18}" for x, y in route)

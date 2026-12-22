@@ -102,5 +102,5 @@
   <br><br>
   <img width="100%" src="profile/activity.svg" alt="最近 31 天的每日贡献">
   <br><br>
-  <img width="100%" src="profile/skyline.svg" alt="过去一年的 3D 贡献图">
+  <img width="100%" src="profile/skyline.svg" alt="年度贡献天际线 · 星环轨道">
 </div>
