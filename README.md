@@ -5,7 +5,7 @@
   <br>
   <a href="https://pareto.hua31.com/"><img alt="AI 模型性价比排行榜" src="https://img.shields.io/badge/AI-%E6%A8%A1%E5%9E%8B%E6%80%A7%E4%BB%B7%E6%AF%94%E6%8E%92%E8%A1%8C%E6%A6%9C-087c90?style=flat-square"></a>
   <a href="https://github.com/HuaHua-Technophile?tab=followers"><img alt="GitHub 关注者" src="https://img.shields.io/github/followers/HuaHua-Technophile?label=%E5%85%B3%E6%B3%A8%E8%80%85&amp;style=flat-square&amp;color=805ad5"></a>
-  <img alt="主页访问量" src="https://komarev.com/ghpvc/?username=HuaHua-Technophile&amp;label=%E8%AE%BF%E9%97%AE%E9%87%8F&amp;color=7550b7&amp;style=flat-square">
+  <img alt="主页访问量" src="https://komarev.com/ghpvc/?username=HuaHua-Technophile&amp;label=%20%20%20%20%E8%AE%BF%E9%97%AE%E9%87%8F%20%20%20%20&amp;color=7550b7&amp;style=flat-square">
   <br><br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/snake-dark.svg">
