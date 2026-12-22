@@ -93,6 +93,8 @@
   <img width="49%" src="profile/overview.svg" alt="GitHub 个人概览与年度贡献统计">
   <img width="49%" src="profile/languages.svg" alt="个人公开非 Fork 仓库的代码语言占比">
   <br><br>
+  <img width="100%" src="profile/metrics.svg" alt="Metrics 开源协作统计，展示公开仓库的 PR 合并率与议题关闭率">
+  <br><br>
   <img width="100%" src="profile/streak.svg" alt="过去一年的活跃天数与连续贡献天数">
   <br><br>
   <img width="100%" src="profile/activity.svg" alt="最近 31 天的每日贡献">
