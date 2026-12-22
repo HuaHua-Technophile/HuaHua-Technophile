@@ -92,8 +92,7 @@ def update(document, rows, own):
     if document.count(left) != 1 or document.count(right) != 1 or document.index(left) > document.index(right):
         raise ValueError("Expected exactly one numeric star summary")
     summary = f"个人仓库 **{own:,}** 个星标　·　参与贡献的外部项目 **{total:,}** 个星标"
-    newline = "\r\n" if "\r\n" in document else "\n"
-    return newline.join([document.split(left)[0] + left, "", summary, "", right + document.split(right)[1]])
+    return document.split(left)[0] + left + summary + right + document.split(right)[1]
 
 
 if __name__ == "__main__":

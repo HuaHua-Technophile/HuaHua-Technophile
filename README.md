@@ -59,7 +59,7 @@
 </td></tr>
 <tr><td>
 
-### 🛠️ 我做的项目　<sub>[更多项目 ↗](https://github.com/HuaHua-Technophile?tab=repositories)</sub>
+### 🛠️ 我做的项目　[更多项目 ↗](https://github.com/HuaHua-Technophile?tab=repositories)
 
 - **[图枝 PicBranch](https://github.com/HuaHua-Technophile/PicBranch)** · 在安卓手机上跨文件夹连续浏览本机和 NAS 里的图片，读到哪一页，下次就从哪一页继续。
 - **[AI 模型性价比排行榜](https://pareto.hua31.com/)** · 把评测分数和单次任务成本放在同一张图里，看看多花的钱能换来多少性能提升。
@@ -68,7 +68,7 @@
 </td></tr>
 </table>
 
-## 📝 最新博文　<sub>[全部文章 ↗](https://hua31.com/) · [订阅 RSS ↗](https://hua31.com/rss.xml)</sub>
+## 📝 最新博文　[全部文章 ↗](https://hua31.com/) · [订阅 RSS ↗](https://hua31.com/rss.xml)
 
 <!-- blog:start -->
 
@@ -80,13 +80,7 @@
 
 <!-- blog:end -->
 
-## 📊 GitHub 统计
-
-<!-- totals:start -->
-
-个人仓库 **28** 个星标　·　参与贡献的外部项目 **15,131** 个星标
-
-<!-- totals:end -->
+### 📊 GitHub 统计　<!-- totals:start -->个人仓库 **28** 个星标　·　参与贡献的外部项目 **15,131** 个星标<!-- totals:end -->
 
 <div align="center">
   <img width="100%" src="profile/overview.svg" alt="加入 GitHub 的年数和个人活动">
