@@ -26,18 +26,26 @@
 
 <img align="right" width="88" alt="花花" src="https://avatars.githubusercontent.com/u/86878272?v=4">
 
-做界面时，我最喜欢琢磨暗色背景下的玻璃质感。遇到特别丝滑的转场，我会再点一次按钮，就为了多看一遍。
+计算机专业数年练习生，喜欢唱跳Rap乒乓球。
 
-喜欢 AI，尤其看重性价比。两个模型的评测分数差不多，我更想知道，跑完同一个任务，各要花多少钱？
+纯种视觉动物，所以从前端开发出道。后来又去精进平面设计，终于练就了“老人,地铁,手机.jpg”般的优秀审美。
+
+再后来，学全栈，练综合素养，终于成了**企业AI-FDE（AI赋能、数字化转型工程师）**。其实就是把「售前、客户经理、实施、技术支持、陪跑」打包改了个名。简称「高级外包」，又名「贴身客服」。
+
+喜欢暗色主题、动态效果和液态玻璃。遇到特别丝滑的转场，我会再点一次按钮，就为了多看一遍。自己做东西，**视效必须排第一，性能排第二。**
 
 </td></tr>
 <tr><td>
 
 ### 🏢 我在做什么
 
-我在做企业数字化工作台，把同事每天要看的报表放在一起，让程序自动核对数据、发送提醒。我也在尝试用 AI 减少日常工作里的重复操作。
+我在手机零售行业做数字化，给公司搭了一套工作台。
 
-我喜欢自己写工具解决问题。漫画按卷分在不同的文件夹里，我想只选一次上级目录，就能从第一卷一直翻到最后一页。于是就有了图枝。
+**顾客看中了一款手机，本店没货怎么办？** 店员可以在工作台查其他门店的在售库存，找到合适的机器，直接向对方门店发起申请。谁接了单、事情办到哪一步，两边都能查到。
+
+**这个月卖得怎么样，赚了多少？** 选好门店和月份，经营报表里就能看到业绩离目标还有多远，扣掉费用后还剩多少利润。哪笔数对不上，还能点进去查来源，看看取的是哪个月的数据、按什么口径算的。
+
+我也做了自动取数、报表核对和消息提醒，正在和同事一起试着用AI处理重复工作。
 
 ### 技能与工具
 
@@ -61,16 +69,21 @@
 </td></tr>
 <tr><td>
 
-### 🛠️ 我做的项目　[更多项目 ↗](https://github.com/HuaHua-Technophile?tab=repositories)
+### 🛠️ 我做的项目 [更多项目↗](https://github.com/HuaHua-Technophile?tab=repositories)
 
-- **[图枝 PicBranch](https://github.com/HuaHua-Technophile/PicBranch)** · 在安卓手机上跨文件夹连续浏览本机和 NAS 里的图片，读到哪一页，下次就从哪一页继续。
-- **[AI 模型性价比排行榜](https://pareto.hua31.com/)** · 把评测分数和单次任务成本放在同一张图里，看看多花的钱能换来多少性能提升。
-- **[纯黑 OLED 主题](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme)** · 把 VS Code 背景调成纯黑，保留 Dark 2026 原有的语法配色。
+- **[图枝 PicBranch](https://github.com/HuaHua-Technophile/PicBranch)** · 漫画按卷分在不同文件夹里，我想选一次目录就能翻到最后一页，于是做了图枝。在安卓手机上能连着看本机和NAS里的图片，下次打开还能接着读。
+- **[AI模型性价比排行榜](https://pareto.hua31.com/)** · 喜欢AI，尤其看重性价比。两个模型分数差不多，跑完同一个任务各要花多少钱？我把评测分数和单次任务成本画在了一张图上。
+- **[纯黑OLED主题](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme)** · 把VS Code背景调成纯黑，保留Dark 2026原有的语法配色。
+
+### 🕳️ 未填完的坑
+
+- **[PicLoom 生图工作台](https://github.com/HuaHua-Technophile/PicLoom_Super-image-playground)** · Windows原型已经公开，能用自己的API管理提示词、参考图和生成任务。接下来继续完善，再补上开源许可。
+- **搜索引擎双栏排版＋去广告脚本** · 想让搜索结果在宽屏上排成两栏，顺手把广告也清掉。
 
 </td></tr>
 </table>
 
-## 📝 最新博文　[全部文章 ↗](https://hua31.com/) · [订阅 RSS ↗](https://hua31.com/rss.xml)
+## 📝 最新博文 [全部文章↗](https://hua31.com/) · [订阅RSS↗](https://hua31.com/rss.xml)
 
 <!-- blog:start -->
 
@@ -82,7 +95,7 @@
 
 <!-- blog:end -->
 
-### 📊 GitHub 统计　<!-- totals:start -->个人作品 **28** 个星标　·　开源贡献版图 **15,131** 个星标<!-- totals:end -->
+### 📊 GitHub统计 <!-- totals:start -->个人作品 **28** 个星标 · 开源贡献版图 **15,131** 个星标<!-- totals:end -->
 
 <div align="center">
   <img width="100%" src="profile/overview.svg" alt="加入 GitHub 的年数和个人活动">

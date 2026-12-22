@@ -88,7 +88,7 @@ def update(document, rows, own):
     left, right = "<!-- totals:start -->", "<!-- totals:end -->"
     if document.count(left) != 1 or document.count(right) != 1 or document.index(left) > document.index(right):
         raise ValueError("Expected exactly one numeric star summary")
-    summary = f"个人作品 **{own:,}** 个星标　·　开源贡献版图 **{total:,}** 个星标"
+    summary = f"个人作品 **{own:,}** 个星标 · 开源贡献版图 **{total:,}** 个星标"
     return document.split(left)[0] + left + summary + right + document.split(right)[1]
 
 
