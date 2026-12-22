@@ -89,8 +89,10 @@
 <!-- totals:end -->
 
 <div align="center">
-  <img width="49%" src="profile/overview.svg" alt="加入 GitHub 的年数和个人活动">
-  <img width="49%" src="profile/languages.svg" alt="个人公开非 Fork 仓库的代码语言占比">
+  <img width="100%" src="profile/overview.svg" alt="加入 GitHub 的年数和个人活动">
+  <br><br>
+  <img width="390" src="profile/languages.svg" alt="个人公开非 Fork 仓库的代码语言占比">
+  <img width="390" src="profile/radar.svg" alt="近一年五类贡献次数的雷达图，采用对数刻度">
   <br><br>
   <img width="100%" src="profile/repositories.svg" alt="公开仓库及版本发布统计">
   <br><br>

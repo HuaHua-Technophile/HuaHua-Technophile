@@ -41,13 +41,15 @@ def render(svg, repos):
         ("发起的议题", number(r"([\d,]+) Issues? opened")),
         ("议题评论", number(r"([\d,]+) issue comments?")),
     ]
-    body = [text(29, 45, "个人活动", 27, CYAN, 700),
-            text(470, 44, f"加入 GitHub 已有 {years} 年", 19, "#d4c6ff", 500, "end"),
-            '<path d="M30 69H470" stroke="#393754"/>']
+    body = [text(33, 42, "个人活动 · Metrics", 25, CYAN, 700),
+            text(987, 42, f"加入 GitHub 已有 {years} 年", 20, "#d4c6ff", 500, "end")]
     for i, (label, count) in enumerate(activity):
-        y = 112 + 47*i
-        body += [text(30, y, label, 22), text(468, y, f"{count:,}", 25, LILAC, 700, "end")]
-    save("overview", 500, 334, "GitHub 个人活动", body)
+        x = 102 + i*204
+        body += [text(x, 102, f"{count:,}", 38, [CYAN,LILAC,PINK,LILAC,CYAN][i], 700, "middle"),
+                 text(x, 140, label, 21, "#dde1f3", 500, "middle")]
+        if i:
+            body.append(f'<path d="M{x-102} 68v75" stroke="#403657"/>')
+    save("overview", 1020, 166, "GitHub 个人活动", body)
 
     stats = [
         ("公开仓库", len(rows)),
