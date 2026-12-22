@@ -91,8 +91,9 @@
 <!-- stars:end -->
 
 <div align="center">
-  <img width="49%" src="profile/overview.svg" alt="GitHub 个人概览与年度贡献统计">
-  <img width="49%" src="profile/languages.svg" alt="个人公开非 Fork 仓库的代码语言占比">
+  <img width="680" src="profile/overview.svg" alt="GitHub Metrics 双栏统计概览">
+  <br><br>
+  <img width="500" src="profile/languages.svg" alt="个人公开非 Fork 仓库的代码语言占比">
   <br><br>
   <img width="100%" src="profile/metrics.svg" alt="Metrics 开源协作统计，展示公开仓库的 PR 合并率与议题关闭率">
   <br><br>

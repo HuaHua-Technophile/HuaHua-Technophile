@@ -16,14 +16,13 @@ QUERY = """
 query($login:String!) {
   user(login:$login) {
     contributionsCollection {
-      totalCommitContributions totalPullRequestReviewContributions
       contributionCalendar {
         totalContributions weeks { contributionDays { date contributionCount } }
       }
     }
     repositories(first:100, privacy:PUBLIC, ownerAffiliations:OWNER, isFork:false) {
       totalCount nodes {
-        forkCount languages(first:100,orderBy:{field:SIZE,direction:DESC}) {
+        languages(first:100,orderBy:{field:SIZE,direction:DESC}) {
           edges { size node { name } }
         }
       }
@@ -87,23 +86,13 @@ def calendar(days):
     save("activity", 1020, 278, "最近 31 天的每日贡献", body)
 
 
-def cards(user, c):
+def cards(user):
     repos = user["repositories"]
     assert len(repos["nodes"]) == repos["totalCount"] > 0
     totals = Counter()
     for repo in repos["nodes"]:
         for edge in repo["languages"]["edges"]:
             totals[edge["node"]["name"]] += edge["size"]
-    metrics = [("公开仓库", repos["totalCount"]),
-               ("项目被 Fork 次数", sum(r["forkCount"] for r in repos["nodes"])),
-               ("代码提交贡献", c["totalCommitContributions"]),
-               ("代码审查贡献", c["totalPullRequestReviewContributions"])]
-    body = [text(29, 44, "GitHub 概览", 27, CYAN, 700)]
-    for i, (label, count) in enumerate(metrics):
-        y = 99 + 52*i
-        body += [text(30, y, label, 23), text(467, y, f"{count:,}", 26, LILAC, 700, "end")]
-    body.append(text(29, 307, "仓库不含 Fork · 贡献统计周期为过去一年", 17, "#b7bfd9"))
-    save("overview", 500, 334, "公开项目与年度贡献", body)
     body = [text(29, 44, "编程语言占比（按代码字节数）", 27, LILAC, 700)]
     top = totals.most_common(5)
     if len(totals) > 5:
@@ -169,6 +158,6 @@ if __name__ == "__main__":
     cal = c["contributionCalendar"]
     days = [d for w in cal["weeks"] for d in w["contributionDays"]]
     assert len(days) >= 365 and sum(d["contributionCount"] for d in days) == cal["totalContributions"]
-    cards(user, c)
+    cards(user)
     calendar(days)
     graphics(days)
