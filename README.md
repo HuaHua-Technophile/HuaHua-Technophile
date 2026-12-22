@@ -27,7 +27,7 @@
 
 <img align="right" width="88" alt="Huahua" src="https://avatars.githubusercontent.com/u/86878272?v=4">
 
-I’ve spent years training for my big debut in computer science. My talents include singing, dancing, rapping, and table tennis.
+I’ve spent years training for my big debut in computer science. My talents include 唱跳RAP,table tennis.
 
 I’m a visual creature, so I got my start in frontend development. Then I studied graphic design and finally learned just how bad my taste is. Now I look at my own designs like that old guy in the subway meme squinting at his phone.
 
