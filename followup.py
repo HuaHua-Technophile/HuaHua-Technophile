@@ -9,8 +9,8 @@ from generate_profile import CYAN, LILAC, PINK, USER, save, text
 
 def extract(obj):
     if isinstance(obj, dict):
-        if all(isinstance(obj.get(k), dict) for k in ("issues", "pr")) and "merged" in obj["pr"]:
-            pr, issues = obj["pr"], obj["issues"]
+        if isinstance(obj.get("user"), dict) and {"pr", "issues"} <= obj["user"].keys():
+            pr, issues = obj["user"]["pr"], obj["user"]["issues"]
             return [pr["merged"], pr["closed"], pr["open"] + pr["drafts"],
                     issues["closed"], issues["open"]]
         for value in obj.values():
@@ -66,6 +66,9 @@ if __name__ == "__main__":
         print("counts=" + json.dumps(validate(extract(json.load(sys.stdin)))))
     else:
         data = os.environ.get("FOLLOWUP_COUNTS")
-        counts = validate(json.loads(data) if data else public_counts())
+        counts = validate(public_counts())
+        if data and validate(json.loads(data)) != counts:
+            print("::warning::Metrics counts differ from public search. Using explicit public filters.")
+            data = None
         print("Metrics Follow-up" if data else "GitHub public search", counts)
         render(counts)
