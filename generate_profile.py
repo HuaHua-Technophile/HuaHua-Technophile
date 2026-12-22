@@ -117,6 +117,21 @@ def radar(c):
                  text(x, y, f"{labels[i]} {values[i]:,}", 19, "#f2eeff", 600, align)]
     save("radar", 500, 334, "过去一年五类贡献次数，中心为零，首圈为一次，逐圈扩大十倍", body)
 
+def pair_charts():
+    """Keep both cards together even when GitHub wraps inline images."""
+    panels = []
+    for x, name in ((0, "languages"), (520, "radar")):
+        svg = (OUT / (name + ".svg")).read_text(encoding="utf-8")
+        root = ET.fromstring(svg)
+        if root.get("viewBox") != "0 0 500 334":
+            raise ValueError("Unexpected panel dimensions")
+        for key in ("bg", "shine"):
+            svg = svg.replace(f'id="{key}"', f'id="{name}-{key}"')
+            svg = svg.replace(f'url(#{key})', f'url(#{name}-{key})')
+        panels.append(svg.replace("<svg ", f'<svg x="{x}" y="0" ', 1))
+    save("languages-radar", 1020, 334, "编程语言占比与贡献雷达", panels, bg=False)
+
+
 def draw_orbits(days, cells, width, maximum):
     cyan, violet, ice = "#6cf6ff", "#e488ff", "#e7f5ff"
     body = ['<defs><linearGradient id="night" x2="1" y2="1">'
@@ -210,4 +225,5 @@ if __name__ == "__main__":
     assert len(days) >= 365 and sum(d["contributionCount"] for d in days) == cal["totalContributions"]
     cards(user)
     radar(c)
+    pair_charts()
     graphics(days)

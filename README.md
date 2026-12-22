@@ -2,11 +2,17 @@
 
 <div align="center">
   <img src="profile/hello.svg" width="520" alt="你好，我是花花！">
+</div>
+
+<div align="center">
   <a href="https://hua31.com/"><img alt="个人博客" src="https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-hua31.com-7250bd?style=flat-square"></a>
   <a href="mailto:feedback@hua31.com"><img alt="邮箱 feedback@hua31.com" src="https://img.shields.io/badge/%E9%82%AE%E7%AE%B1-feedback%40hua31.com-087c90?style=flat-square"></a>
   <a href="https://github.com/HuaHua-Technophile?tab=followers"><img alt="GitHub 关注者" src="https://img.shields.io/github/followers/HuaHua-Technophile?label=%E5%85%B3%E6%B3%A8%E8%80%85&amp;style=flat-square&amp;color=805ad5"></a>
   <img alt="主页访问量" src="https://komarev.com/ghpvc/?username=HuaHua-Technophile&amp;label=%20%20%20%20%E8%AE%BF%E9%97%AE%E9%87%8F%20%20%20%20&amp;color=7550b7&amp;style=flat-square">
   <!-- stars:start --><img alt="开源共建贡献 15,159 Stars" title="个人作品与外部项目合计 15,159 个星标" src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90%E5%85%B1%E5%BB%BA%E8%B4%A1%E7%8C%AE-%E2%98%85%2015.2K-7250bd?style=flat-square"><!-- stars:end -->
+</div>
+
+<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/snake-dark.svg">
     <img src="profile/snake-light.svg" width="100%" alt="贡献日历贪吃蛇动画">
@@ -80,8 +86,7 @@
 
 <div align="center">
   <img width="100%" src="profile/overview.svg" alt="加入 GitHub 的年数和个人活动">
-  <img width="390" src="profile/languages.svg" alt="个人公开非 Fork 仓库的代码语言占比">
-  <img width="390" src="profile/radar.svg" alt="近一年五类贡献次数的雷达图，采用对数刻度">
+  <img width="100%" src="profile/languages-radar.svg" alt="左侧为公开非 Fork 仓库的代码语言占比，右侧为近一年五类贡献次数的雷达图">
   <img width="100%" src="profile/repositories.svg" alt="公开仓库及版本发布统计">
   <img width="100%" src="profile/metrics.svg" alt="Metrics 开源协作统计，展示公开仓库的 PR 合并率与议题关闭率">
   <img width="100%" src="profile/skyline.svg" alt="年度贡献天际线 · 星环轨道">
