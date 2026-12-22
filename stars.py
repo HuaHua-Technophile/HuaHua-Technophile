@@ -79,19 +79,16 @@ def update(document, rows, own):
         raise ValueError("Expected exactly one star summary")
     total = sum(count for count, _ in rows)
 
-    def badge(label, count, color):
-        short = f"{count / 1000:.1f}K" if count >= 1000 else str(count)
-        url = f"https://img.shields.io/badge/{quote(label)}-{short}-{color}?style=flat-square"
-        return f'<img alt="{label} {count:,}" title="{label} {count:,}" src="{url}">'
-
-    personal = badge("个人仓库 Star", own, "7250bd")
-    upstream = badge("参与贡献的外部项目 Star", total, "087c90")
-    badges = f'<a href="https://github.com/{USER}?tab=repositories">{personal}</a> {upstream}'
-    document = document.split(start)[0] + start + badges + end + document.split(end)[1]
+    combined = own + total
+    short = f"{combined / 1000:.1f}K" if combined >= 1000 else str(combined)
+    label = "开源共建贡献"
+    url = f"https://img.shields.io/badge/{quote(label)}-{quote('★ ' + short)}-7250bd?style=flat-square"
+    badge = f'<img alt="{label} {combined:,} Stars" title="个人作品与外部项目合计 {combined:,} 个星标" src="{url}">'
+    document = document.split(start)[0] + start + badge + end + document.split(end)[1]
     left, right = "<!-- totals:start -->", "<!-- totals:end -->"
     if document.count(left) != 1 or document.count(right) != 1 or document.index(left) > document.index(right):
         raise ValueError("Expected exactly one numeric star summary")
-    summary = f"个人仓库 **{own:,}** 个星标　·　参与贡献的外部项目 **{total:,}** 个星标"
+    summary = f"个人作品 **{own:,}** 个星标　·　开源贡献版图 **{total:,}** 个星标"
     return document.split(left)[0] + left + summary + right + document.split(right)[1]
 
 

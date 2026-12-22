@@ -8,7 +8,7 @@
   <a href="https://github.com/HuaHua-Technophile?tab=followers"><img alt="GitHub 关注者" src="https://img.shields.io/github/followers/HuaHua-Technophile?label=%E5%85%B3%E6%B3%A8%E8%80%85&amp;style=flat-square&amp;color=805ad5"></a>
   <img alt="主页访问量" src="https://komarev.com/ghpvc/?username=HuaHua-Technophile&amp;label=%20%20%20%20%E8%AE%BF%E9%97%AE%E9%87%8F%20%20%20%20&amp;color=7550b7&amp;style=flat-square">
   <br>
-  <!-- stars:start --><a href="https://github.com/HuaHua-Technophile?tab=repositories"><img alt="个人仓库 Star 28" title="个人仓库 Star 28" src="https://img.shields.io/badge/%E4%B8%AA%E4%BA%BA%E4%BB%93%E5%BA%93%20Star-28-7250bd?style=flat-square"></a> <img alt="参与贡献的外部项目 Star 15,131" title="参与贡献的外部项目 Star 15,131" src="https://img.shields.io/badge/%E5%8F%82%E4%B8%8E%E8%B4%A1%E7%8C%AE%E7%9A%84%E5%A4%96%E9%83%A8%E9%A1%B9%E7%9B%AE%20Star-15.1K-087c90?style=flat-square"><!-- stars:end -->
+  <!-- stars:start --><img alt="开源共建贡献 15,159 Stars" title="个人作品与外部项目合计 15,159 个星标" src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90%E5%85%B1%E5%BB%BA%E8%B4%A1%E7%8C%AE-%E2%98%85%2015.2K-7250bd?style=flat-square"><!-- stars:end -->
   <br><br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/snake-dark.svg">
@@ -80,7 +80,7 @@
 
 <!-- blog:end -->
 
-### 📊 GitHub 统计　<!-- totals:start -->个人仓库 **28** 个星标　·　参与贡献的外部项目 **15,131** 个星标<!-- totals:end -->
+### 📊 GitHub 统计　<!-- totals:start -->个人作品 **28** 个星标　·　开源贡献版图 **15,131** 个星标<!-- totals:end -->
 
 <div align="center">
   <img width="100%" src="profile/overview.svg" alt="加入 GitHub 的年数和个人活动">
