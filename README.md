@@ -29,8 +29,6 @@
 
 I’ve spent years training for my big debut in computer science. My talents include singing, dancing, rapping, and table tennis.
 
-FPS skills maxed out. I made the top 100 six times in a certain old-school shooter.
-
 I’m a visual creature, so I got my start in frontend development. Then I studied graphic design until I’d perfected the discerning gaze of the old man squinting at his phone on the subway.
 
 I went full stack, picked up a few more skills, and became an **Enterprise AI-FDE**. I help companies put AI to work and digitize their operations. That’s presales, account management, implementation, tech support, and ongoing coaching rolled into one shiny new title. Think “premium contractor” meets “personal concierge.”
@@ -38,6 +36,8 @@ I went full stack, picked up a few more skills, and became an **Enterprise AI-FD
 I love dark themes, motion design, and Liquid Glass. If a transition is smooth enough, I’ll click the button again just to watch it. When I build something, **visuals come first. Performance comes second.**
 
 I love being the guinea pig for new tech. I’ve been experimenting with AI since 2022 and follow the news daily. My favorite spectator sport is watching Opus and GPT go head-to-head. When I pick a model for myself, I still want the best bang for my buck.
+
+FPS skills maxed out. I made the top 100 six times in a certain old-school shooter.
 
 </td></tr>
 <tr><td>

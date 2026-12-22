@@ -84,13 +84,13 @@ def update(document, rows, own, english=False):
     label = "Open source" if english else "开源共建贡献"
     url = f"https://img.shields.io/badge/{quote(label)}-{quote('★ ' + short)}-7250bd?style=flat-square"
     title = (f"{combined:,} stars across my projects and projects I contributed to"
-             if english else f"个人作品与外部项目合计 {combined:,} 个星标")
+             if english else f"个人作品与外部项目合计 {combined:,} 个Star")
     badge = f'<img alt="{label} {combined:,} Stars" title="{title}" src="{url}">'
     document = document.split(start)[0] + start + badge + end + document.split(end)[1]
     left, right = "<!-- totals:start -->", "<!-- totals:end -->"
     if document.count(left) != 1 or document.count(right) != 1 or document.index(left) > document.index(right):
         raise ValueError("Expected exactly one numeric star summary")
-    summary = f"个人作品 **{own:,}** 个星标 · 开源贡献版图 **{total:,}** 个星标"
+    summary = f"个人作品 **{own:,}** 个Star · 开源贡献版图 **{total:,}** 个Star"
     if english:
         summary = f"My projects **{own:,}** stars · Projects I’ve contributed to **{total:,}** stars"
     return document.split(left)[0] + left + summary + right + document.split(right)[1]
