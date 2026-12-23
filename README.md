@@ -10,7 +10,7 @@
   <a href="mailto:feedback@hua31.com"><img alt="Email feedback@hua31.com" src="https://img.shields.io/badge/Email-feedback%40hua31.com-087c90?style=flat-square"></a>
   <a href="https://github.com/HuaHua-Technophile?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/HuaHua-Technophile?label=Followers&amp;style=flat-square&amp;color=805ad5"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=HuaHua-Technophile&amp;label=Views&amp;color=7550b7&amp;style=flat-square">
-  <!-- stars:start --><img alt="Open source 15,160 Stars" title="15,160 stars across my projects and projects I contributed to" src="https://img.shields.io/badge/Open%20source-%E2%98%85%2015.2K-7250bd?style=flat-square"><!-- stars:end -->
+  <!-- stars:start --><img alt="Open source 15,170 Stars" title="15,170 stars across my projects and projects I contributed to" src="https://img.shields.io/badge/Open%20source-%E2%98%85%2015.2K-7250bd?style=flat-square"><!-- stars:end -->
 </div>
 
 <div align="center">
@@ -102,7 +102,7 @@ At work and at home, I like building my own tools to solve the problems I run in
 
 <!-- blog:end -->
 
-### 📊 GitHub stats <!-- totals:start -->My projects **28** stars · Projects I’ve contributed to **15,132** stars<!-- totals:end -->
+### 📊 GitHub stats <!-- totals:start -->My projects **28** stars · Projects I’ve contributed to **15,142** stars<!-- totals:end -->
 
 <div align="center">
   <img width="100%" src="profile/en/overview.svg" alt="Time on GitHub and personal activity">
