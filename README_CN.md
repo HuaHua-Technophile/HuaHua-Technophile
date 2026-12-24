@@ -78,6 +78,7 @@ FPS技术力MAX，曾经在某老牌射击游戏里6次打进排行榜前百。
 
 ### 🛠️ 我做的项目 [更多项目↗](https://github.com/HuaHua-Technophile?tab=repositories)
 
+- **[Cross-Agent](https://github.com/HuaHua-Technophile/Cross-Agent)** · 我用 Codex 把任务派给 WorkBuddy 或商汤小浣熊。要是想追问，打开桌面客户端就能接着原来的对话聊。
 - **[图枝 PicBranch](https://github.com/HuaHua-Technophile/PicBranch)** · 漫画按卷分在不同文件夹里，我想选一次目录就能翻到最后一页，于是做了图枝。在安卓手机上能连着看本机和NAS里的图片，下次打开还能接着读。
 - **[AI模型性价比排行榜](https://pareto.hua31.com/)** · 喜欢AI，尤其看重性价比。两个模型分数差不多，跑完同一个任务各要花多少钱？我把评测分数和单次任务成本画在了一张图上。
 - **[纯黑OLED主题](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme)** · 把VS Code背景调成纯黑，保留Dark 2026原有的语法配色。

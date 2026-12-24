@@ -78,6 +78,7 @@ At work and at home, I like building my own tools to solve the problems I run in
 
 ### 🛠️ My projects [More projects ↗](https://github.com/HuaHua-Technophile?tab=repositories)
 
+- **[Cross-Agent](https://github.com/HuaHua-Technophile/Cross-Agent)** · I send tasks from Codex to WorkBuddy or SenseTime Raccoon on Windows. When I want to ask a follow-up, I can pick up the same conversation in the desktop app.
 - **[PicBranch](https://github.com/HuaHua-Technophile/PicBranch)** · I wanted to open one folder and read straight through every volume of a manga. PicBranch lets me do that on Android, with images on my phone or NAS, and remembers where I left off.
 - **[AI Model Price–Performance Explorer](https://pareto.hua31.com/)** · When two models score about the same, what does each cost to finish the same job? I put benchmark scores and cost per task on one chart.
 - **[Pure Black OLED Theme](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme)** · A true black background for VS Code with the original syntax colors from Dark 2026.
