@@ -94,11 +94,11 @@ At work and at home, I like building my own tools to solve the problems I run in
 
 <!-- blog:start -->
 
-- 2026-12-22 · [Is my model being rerouted? How I check every hour with Dubias](https://hua31.com/posts/dubias-model-routing)
-- 2026-12-19 · [How to support both Dark Reader and Chrome Auto Dark Mode](https://hua31.com/posts/chrome-auto-dark-theme-dark-reader)
-- 2026-12-15 · [Three RSS feeds, one Codex quota announcement. How do you send just one alert?](https://hua31.com/posts/codex-rss-deduplication)
-- 2026-12-14 · [Troubleshooting Windows Remote Desktop from the local machine to a remote network](https://hua31.com/posts/remote-connection-troubleshooting)
-- 2026-12-14 · [Tailscale took a detour through San Francisco. How do I verify the Hong Kong peer relay?](https://hua31.com/posts/tailscale-peer-relay)
+- 2026-12-22 · [Hourly model routing checks with Dubias](https://hua31.com/posts/dubias-model-routing)
+- 2026-12-19 · [Website support for Dark Reader and Chrome Auto Dark Mode](https://hua31.com/posts/chrome-auto-dark-theme-dark-reader)
+- 2026-12-15 · [Deduplicating Codex quota notifications across RSS feeds](https://hua31.com/posts/codex-rss-deduplication)
+- 2026-12-14 · [Troubleshooting local and off-site Windows Remote Desktop connections](https://hua31.com/posts/remote-connection-troubleshooting)
+- 2026-12-14 · [Verifying the Hong Kong Peer Relay route for remote access with Tailscale](https://hua31.com/posts/tailscale-peer-relay)
 
 <!-- blog:end -->
 

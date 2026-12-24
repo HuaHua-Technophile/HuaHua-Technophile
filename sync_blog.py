@@ -10,8 +10,8 @@ from xml.etree import ElementTree
 
 SITE = "https://hua31.com/"
 ENGLISH_TITLES = {
-    "模型被路由到别处了吗？我用定时任务配合 Dubias 每小时测一次":
-        "Is my model being rerouted? How I check every hour with Dubias",
+    "Dubias 模型路由每小时定时检测":
+        "Hourly model routing checks with Dubias",
 }
 README = Path(__file__).with_name("README.md")
 START, END = "<!-- blog:start -->", "<!-- blog:end -->"

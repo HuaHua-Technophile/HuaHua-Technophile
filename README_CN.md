@@ -94,11 +94,11 @@ FPS技术力MAX，曾经在某老牌射击游戏里6次打进排行榜前百。
 
 <!-- blog:start -->
 
-- 2026-12-22 · [模型被路由到别处了吗？我用定时任务配合 Dubias 每小时测一次](https://hua31.com/posts/dubias-model-routing)
-- 2026-12-19 · [如何同时适配 Dark Reader 和 Chrome 强制深色模式？](https://hua31.com/posts/chrome-auto-dark-theme-dark-reader)
-- 2026-12-15 · [三个 RSS 源转发同一条 Codex 额度消息，怎么只提醒一次？](https://hua31.com/posts/codex-rss-deduplication)
-- 2026-12-14 · [远程桌面连不上怎么办？从本机到异地逐层排查 Windows 连接](https://hua31.com/posts/remote-connection-troubleshooting)
-- 2026-12-14 · [Tailscale 异地远控绕到旧金山，怎样确认香港 Peer Relay 生效？](https://hua31.com/posts/tailscale-peer-relay)
+- 2026-12-22 · [Dubias 模型路由每小时定时检测](https://hua31.com/posts/dubias-model-routing)
+- 2026-12-19 · [网页适配 Dark Reader 与 Chrome 强制深色模式](https://hua31.com/posts/chrome-auto-dark-theme-dark-reader)
+- 2026-12-15 · [Codex 额度通知的跨 RSS 源去重](https://hua31.com/posts/codex-rss-deduplication)
+- 2026-12-14 · [Windows 远程桌面从本机到异地的连接故障排查](https://hua31.com/posts/remote-connection-troubleshooting)
+- 2026-12-14 · [Tailscale 异地远控的香港 Peer Relay 路径验证](https://hua31.com/posts/tailscale-peer-relay)
 
 <!-- blog:end -->
 
