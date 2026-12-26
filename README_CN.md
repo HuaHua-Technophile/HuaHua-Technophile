@@ -10,7 +10,7 @@
   <a href="mailto:feedback@hua31.com"><img alt="邮箱 feedback@hua31.com" src="https://img.shields.io/badge/%E9%82%AE%E7%AE%B1-feedback%40hua31.com-087c90?style=flat-square"></a>
   <a href="https://github.com/HuaHua-Technophile?tab=followers"><img alt="GitHub 关注者" src="https://img.shields.io/github/followers/HuaHua-Technophile?label=%E5%85%B3%E6%B3%A8%E8%80%85&amp;style=flat-square&amp;color=805ad5"></a>
   <img alt="主页访问量" src="https://komarev.com/ghpvc/?username=HuaHua-Technophile&amp;label=%20%20%20%20%E8%AE%BF%E9%97%AE%E9%87%8F%20%20%20%20&amp;color=7550b7&amp;style=flat-square">
-  <!-- stars:start --><img alt="开源共建贡献 15,185 Stars" title="个人作品与外部项目合计 15,185 个Star" src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90%E5%85%B1%E5%BB%BA%E8%B4%A1%E7%8C%AE-%E2%98%85%2015.2K-7250bd?style=flat-square"><!-- stars:end -->
+  <!-- stars:start --><img alt="开源共建贡献 15,204 Stars" title="个人作品与外部项目合计 15,204 个Star" src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90%E5%85%B1%E5%BB%BA%E8%B4%A1%E7%8C%AE-%E2%98%85%2015.2K-7250bd?style=flat-square"><!-- stars:end -->
 </div>
 
 <div align="center">
@@ -103,7 +103,7 @@ FPS技术力MAX，曾经在某老牌射击游戏里6次打进排行榜前百。
 
 <!-- blog:end -->
 
-### 📊 GitHub统计 <!-- totals:start -->个人作品 **28** 个Star · 开源贡献版图 **15,157** 个Star<!-- totals:end -->
+### 📊 GitHub统计 <!-- totals:start -->个人作品 **28** 个Star · 开源贡献版图 **15,176** 个Star<!-- totals:end -->
 
 <div align="center">
   <img width="100%" src="profile/overview.svg" alt="加入 GitHub 的年数和个人活动">
