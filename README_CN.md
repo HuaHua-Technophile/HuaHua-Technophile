@@ -1,7 +1,10 @@
 [![HUAHUA · 个人博客](banner.png)](https://hua31.com/)
 
 <div align="center">
-  <img src="profile/hello.svg" width="520" alt="你好，我是花花！"><br>
+  <img src="profile/hello.svg" width="520" alt="你好，我是花花！">
+</div>
+
+<div align="center">
   <a href="https://github.com/HuaHua-Technophile"><img alt="English" src="https://img.shields.io/badge/English-6252ac?style=flat-square"></a>
   <a href="https://hua31.com/"><img alt="个人博客" src="https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-hua31.com-7250bd?style=flat-square"></a>
   <a href="mailto:feedback@hua31.com"><img alt="邮箱 feedback@hua31.com" src="https://img.shields.io/badge/%E9%82%AE%E7%AE%B1-feedback%40hua31.com-087c90?style=flat-square"></a>
@@ -10,13 +13,17 @@
   <!-- stars:start --><img alt="开源共建贡献 15,235 Stars" title="个人作品与外部项目合计 15,235 个Star" src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90%E5%85%B1%E5%BB%BA%E8%B4%A1%E7%8C%AE-%E2%98%85%2015.2K-7250bd?style=flat-square"><!-- stars:end -->
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/snake-dark.svg">
-  <img src="profile/snake-light.svg" width="100%" alt="贡献日历贪吃蛇动画">
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/snake-dark.svg">
+    <img src="profile/snake-light.svg" width="100%" alt="贡献日历贪吃蛇动画">
+  </picture>
+</div>
 
-<details>
-<summary>🤺 关于我</summary>
+<table>
+<tr><td>
+
+### 🤺 关于我
 
 <img align="right" width="88" alt="花花" src="https://avatars.githubusercontent.com/u/86878272?v=4">
 
@@ -32,7 +39,8 @@
 
 FPS技术力MAX，曾经在某老牌射击游戏里6次打进排行榜前百。
 
-</details>
+</td></tr>
+<tr><td>
 
 ### 🏢 我在做什么
 
@@ -46,12 +54,27 @@ FPS技术力MAX，曾经在某老牌射击游戏里6次打进排行榜前百。
 
 喜欢自己开发工具解决问题，工作如此，生活亦是如此。
 
-<details>
-<summary>技能与工具</summary>
+### 技能与工具
 
-HTML5 · CSS · JavaScript · TypeScript · Vue.js · Vite · Node.js · pnpm · Visual Studio Code · Adobe Photoshop · Adobe Premiere Pro · 剪映 · OpenAI Codex · Claude Code
+<p align="center">
+  <img src="profile/icons/html.svg" alt="HTML5" title="HTML5" width="44" height="44">
+  <img src="profile/icons/css.svg" alt="CSS" title="CSS" width="44" height="44">
+  <img src="profile/icons/js.svg" alt="JavaScript" title="JavaScript" width="44" height="44">
+  <img src="profile/icons/ts.svg" alt="TypeScript" title="TypeScript" width="44" height="44">
+  <img src="profile/icons/vue.svg" alt="Vue.js" title="Vue.js" width="44" height="44">
+  <img src="profile/icons/vite.svg" alt="Vite" title="Vite" width="44" height="44">
+  <img src="profile/icons/nodejs.svg" alt="Node.js" title="Node.js" width="44" height="44">
+  <img src="profile/icons/pnpm.svg" alt="pnpm" title="pnpm" width="44" height="44">
+  <img src="profile/icons/vscode.svg" alt="Visual Studio Code" title="Visual Studio Code" width="44" height="44">
+  <img src="profile/icons/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="44" height="44">
+  <img src="profile/icons/pr.svg" alt="Adobe Premiere Pro" title="Adobe Premiere Pro" width="44" height="44">
+  <img src="profile/icons/jianying.png" alt="剪映" title="剪映" width="44" height="44">
+  <img src="profile/icons/codex.svg" alt="OpenAI Codex" title="OpenAI Codex" width="44" height="44">
+  <img src="profile/icons/claudecode.svg" alt="Claude Code" title="Claude Code" width="44" height="44">
+</p>
 
-</details>
+</td></tr>
+<tr><td>
 
 ### 🛠️ 我做的项目 [更多项目↗](https://github.com/HuaHua-Technophile?tab=repositories)
 
@@ -60,13 +83,13 @@ HTML5 · CSS · JavaScript · TypeScript · Vue.js · Vite · Node.js · pnpm ·
 - **[AI模型性价比排行榜](https://pareto.hua31.com/)** · 喜欢AI，尤其看重性价比。两个模型分数差不多，跑完同一个任务各要花多少钱？我把评测分数和单次任务成本画在了一张图上。
 - **[纯黑OLED主题](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme)** · 把VS Code背景调成纯黑，保留Dark 2026原有的语法配色。
 
-<details>
-<summary>🕳️ 未填完的坑</summary>
+### 🕳️ 未填完的坑
 
 - **[PicLoom 生图工作台](https://github.com/HuaHua-Technophile/PicLoom_Super-image-playground)** · Windows原型已经公开，能用自己的API管理提示词、参考图和生成任务。接下来继续完善，再补上开源许可。
 - **搜索引擎双栏排版＋去广告脚本** · 想让搜索结果在宽屏上排成两栏，顺手把广告也清掉。
 
-</details>
+</td></tr>
+</table>
 
 ## 📝 最新博文 [全部文章↗](https://hua31.com/) · [订阅RSS↗](https://hua31.com/rss.xml)
 
@@ -80,15 +103,12 @@ HTML5 · CSS · JavaScript · TypeScript · Vue.js · Vite · Node.js · pnpm ·
 
 <!-- blog:end -->
 
-<details>
-<summary>📊 GitHub统计</summary>
+### 📊 GitHub统计 <!-- totals:start -->个人作品 **28** 个Star · 开源贡献版图 **15,207** 个Star<!-- totals:end -->
 
-<!-- totals:start -->个人作品 **28** 个Star · 开源贡献版图 **15,207** 个Star<!-- totals:end -->
-
-<img width="100%" src="profile/overview.svg" alt="加入 GitHub 的年数和个人活动">
-<img width="100%" src="profile/languages-radar.svg" alt="左侧为公开非 Fork 仓库的代码语言占比，右侧为近一年五类贡献次数的雷达图">
-<img width="100%" src="profile/repositories.svg" alt="公开仓库及版本发布统计">
-<img width="100%" src="profile/metrics.svg" alt="Metrics 开源协作统计，展示公开仓库的 PR 合并率与议题关闭率">
-<img width="100%" src="profile/skyline.svg" alt="年度贡献天际线 · 星环轨道">
-
-</details>
+<div align="center">
+  <img width="100%" src="profile/overview.svg" alt="加入 GitHub 的年数和个人活动">
+  <img width="100%" src="profile/languages-radar.svg" alt="左侧为公开非 Fork 仓库的代码语言占比，右侧为近一年五类贡献次数的雷达图">
+  <img width="100%" src="profile/repositories.svg" alt="公开仓库及版本发布统计">
+  <img width="100%" src="profile/metrics.svg" alt="Metrics 开源协作统计，展示公开仓库的 PR 合并率与议题关闭率">
+  <img width="100%" src="profile/skyline.svg" alt="年度贡献天际线 · 星环轨道">
+</div>

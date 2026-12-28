@@ -1,7 +1,10 @@
 [![HUAHUA · Personal blog](banner.png)](https://hua31.com/)
 
 <div align="center">
-  <img src="profile/en/hello.svg" width="520" alt="Hey, I’m Huahua!"><br>
+  <img src="profile/en/hello.svg" width="520" alt="Hey, I’m Huahua!">
+</div>
+
+<div align="center">
   <a href="https://github.com/HuaHua-Technophile/HuaHua-Technophile/blob/main/README_CN.md"><img alt="中文版本" src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87%E7%89%88%E6%9C%AC-6252ac?style=flat-square"></a>
   <a href="https://hua31.com/"><img alt="Personal blog" src="https://img.shields.io/badge/Blog-hua31.com-7250bd?style=flat-square"></a>
   <a href="mailto:feedback@hua31.com"><img alt="Email feedback@hua31.com" src="https://img.shields.io/badge/Email-feedback%40hua31.com-087c90?style=flat-square"></a>
@@ -10,13 +13,17 @@
   <!-- stars:start --><img alt="Open source 15,235 Stars" title="15,235 stars across my projects and projects I contributed to" src="https://img.shields.io/badge/Open%20source-%E2%98%85%2015.2K-7250bd?style=flat-square"><!-- stars:end -->
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/en/snake-dark.svg">
-  <img src="profile/en/snake-light.svg" width="100%" alt="A snake moving through my contribution calendar">
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/en/snake-dark.svg">
+    <img src="profile/en/snake-light.svg" width="100%" alt="A snake moving through my contribution calendar">
+  </picture>
+</div>
 
-<details>
-<summary>🤺 About me</summary>
+<table>
+<tr><td>
+
+### 🤺 About me
 
 <img align="right" width="88" alt="Huahua" src="https://avatars.githubusercontent.com/u/86878272?v=4">
 
@@ -32,7 +39,8 @@ I love being the guinea pig for new tech. I’ve been experimenting with AI sinc
 
 FPS skills maxed out. I made the top 100 six times in a certain old-school shooter.
 
-</details>
+</td></tr>
+<tr><td>
 
 ### 🏢 What I do
 
@@ -46,12 +54,27 @@ I’m exploring how AI agents, Skills, and the Model Context Protocol (MCP) can 
 
 At work and at home, I like building my own tools to solve the problems I run into.
 
-<details>
-<summary>Skills and tools</summary>
+### Skills and tools
 
-HTML5 · CSS · JavaScript · TypeScript · Vue.js · Vite · Node.js · pnpm · Visual Studio Code · Adobe Photoshop · Adobe Premiere Pro · Jianying (CapCut) · OpenAI Codex · Claude Code
+<p align="center">
+  <img src="profile/icons/html.svg" alt="HTML5" title="HTML5" width="44" height="44">
+  <img src="profile/icons/css.svg" alt="CSS" title="CSS" width="44" height="44">
+  <img src="profile/icons/js.svg" alt="JavaScript" title="JavaScript" width="44" height="44">
+  <img src="profile/icons/ts.svg" alt="TypeScript" title="TypeScript" width="44" height="44">
+  <img src="profile/icons/vue.svg" alt="Vue.js" title="Vue.js" width="44" height="44">
+  <img src="profile/icons/vite.svg" alt="Vite" title="Vite" width="44" height="44">
+  <img src="profile/icons/nodejs.svg" alt="Node.js" title="Node.js" width="44" height="44">
+  <img src="profile/icons/pnpm.svg" alt="pnpm" title="pnpm" width="44" height="44">
+  <img src="profile/icons/vscode.svg" alt="Visual Studio Code" title="Visual Studio Code" width="44" height="44">
+  <img src="profile/icons/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="44" height="44">
+  <img src="profile/icons/pr.svg" alt="Adobe Premiere Pro" title="Adobe Premiere Pro" width="44" height="44">
+  <img src="profile/icons/jianying.png" alt="Jianying (CapCut)" title="Jianying (CapCut)" width="44" height="44">
+  <img src="profile/icons/codex.svg" alt="OpenAI Codex" title="OpenAI Codex" width="44" height="44">
+  <img src="profile/icons/claudecode.svg" alt="Claude Code" title="Claude Code" width="44" height="44">
+</p>
 
-</details>
+</td></tr>
+<tr><td>
 
 ### 🛠️ My projects [More projects ↗](https://github.com/HuaHua-Technophile?tab=repositories)
 
@@ -60,13 +83,13 @@ HTML5 · CSS · JavaScript · TypeScript · Vue.js · Vite · Node.js · pnpm ·
 - **[AI Model Price–Performance Explorer](https://pareto.hua31.com/)** · When two models score about the same, what does each cost to finish the same job? I put benchmark scores and cost per task on one chart.
 - **[Pure Black OLED Theme](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme)** · A true black background for VS Code with the original syntax colors from Dark 2026.
 
-<details>
-<summary>🕳️ Loose ends</summary>
+### 🕳️ Loose ends
 
 - **[PicLoom](https://github.com/HuaHua-Technophile/PicLoom_Super-image-playground)** · A public Windows prototype for managing prompts, reference images, and image generation jobs with your own API. I still need to polish it and add an open-source license.
 - **Two-column search with ad blocking** · A userscript to make better use of wide screens and clear ads out of search results.
 
-</details>
+</td></tr>
+</table>
 
 ## 📝 Latest posts [All posts ↗](https://hua31.com/) · [RSS ↗](https://hua31.com/rss.xml)
 
@@ -80,15 +103,12 @@ HTML5 · CSS · JavaScript · TypeScript · Vue.js · Vite · Node.js · pnpm ·
 
 <!-- blog:end -->
 
-<details>
-<summary>📊 GitHub stats</summary>
+### 📊 GitHub stats <!-- totals:start -->My projects **28** stars · Projects I’ve contributed to **15,207** stars<!-- totals:end -->
 
-<!-- totals:start -->My projects **28** stars · Projects I’ve contributed to **15,207** stars<!-- totals:end -->
-
-<img width="100%" src="profile/en/overview.svg" alt="Time on GitHub and personal activity">
-<img width="100%" src="profile/en/languages-radar.svg" alt="Languages by code size in public non-fork repositories and contributions over the past year">
-<img width="100%" src="profile/en/repositories.svg" alt="Public repository and release statistics">
-<img width="100%" src="profile/en/metrics.svg" alt="Pull request merge and issue closure rates across public repositories">
-<img width="100%" src="profile/en/skyline.svg" alt="Annual contributions in seven orbits">
-
-</details>
+<div align="center">
+  <img width="100%" src="profile/en/overview.svg" alt="Time on GitHub and personal activity">
+  <img width="100%" src="profile/en/languages-radar.svg" alt="Languages by code size in public non-fork repositories and contributions over the past year">
+  <img width="100%" src="profile/en/repositories.svg" alt="Public repository and release statistics">
+  <img width="100%" src="profile/en/metrics.svg" alt="Pull request merge and issue closure rates across public repositories">
+  <img width="100%" src="profile/en/skyline.svg" alt="Annual contributions in seven orbits">
+</div>
