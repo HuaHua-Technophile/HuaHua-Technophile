@@ -40,21 +40,20 @@ def text(x, y, label, size=20, color="#f5f6ff", weight=500, anchor="start"):
             f'font-weight="{weight}" text-anchor="{anchor}">{escape(str(label))}</text>')
 
 
-def save(name, width, height, title, body, bg=True):
-    base = f'<rect width="{width}" height="{height}" rx="22" fill="url(#bg)"/>' if bg else ''
+def save(name, width, height, title, body):
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">
 <title>{escape(title)}</title>
 <defs>
 <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#19132d"/><stop offset=".55" stop-color="#0b0e1b"/><stop offset="1" stop-color="#071823"/></linearGradient>
 <linearGradient id="shine"><stop stop-color="{CYAN}"/><stop offset=".55" stop-color="{LILAC}"/><stop offset="1" stop-color="{PINK}"/></linearGradient>
 </defs>
-{base}<g font-family="Arial, sans-serif">{''.join(body)}</g></svg>
+<g font-family="Arial, sans-serif">{''.join(body)}</g></svg>
 """
     ET.fromstring(svg)
     (OUT / (name + ".svg")).write_text(svg, encoding="utf-8")
 
 
-def cards(user):
+def languages(user):
     repos = user["repositories"]
     assert len(repos["nodes"]) == repos["totalCount"] > 0
     totals = Counter()
@@ -85,7 +84,7 @@ def cards(user):
         angle += span
     body += [text(cx, 192, len(totals), 39, "#f7f6ff", 700, "middle"),
              text(cx, 220, "种语言", 18, "#c2bed9", 500, "middle")]
-    save("languages", 500, 334, "公开非 Fork 仓库的代码语言占比", body)
+    return body
 
 
 def radar(c):
@@ -115,21 +114,15 @@ def radar(c):
         px, py = points[i].split(",")
         body += [f'<circle cx="{px}" cy="{py}" r="5" fill="{CYAN}" stroke="#19132d" stroke-width="1.5"/>',
                  text(x, y, f"{labels[i]} {values[i]:,}", 19, "#f2eeff", 600, align)]
-    save("radar", 500, 334, "过去一年五类贡献次数，中心为零，首圈为一次，逐圈扩大十倍", body)
+    return body
 
-def pair_charts():
-    """Keep both cards together even when GitHub wraps inline images."""
+def pair_charts(user):
     panels = []
-    for x, name in ((0, "languages"), (520, "radar")):
-        svg = (OUT / (name + ".svg")).read_text(encoding="utf-8")
-        root = ET.fromstring(svg)
-        if root.get("viewBox") != "0 0 500 334":
-            raise ValueError("Unexpected panel dimensions")
-        for key in ("bg", "shine"):
-            svg = svg.replace(f'id="{key}"', f'id="{name}-{key}"')
-            svg = svg.replace(f'url(#{key})', f'url(#{name}-{key})')
-        panels.append(svg.replace("<svg ", f'<svg x="{x}" y="0" ', 1))
-    save("languages-radar", 1020, 334, "编程语言占比与贡献雷达", panels, bg=False)
+    for x, body in ((0, languages(user)), (520, radar(user["contributionsCollection"]))):
+        panels.append(f'<g transform="translate({x} 0)"><rect width="500" height="334" rx="22" fill="url(#bg)"/>')
+        panels.extend(body)
+        panels.append('</g>')
+    save("languages-radar", 1020, 334, "编程语言占比与贡献雷达", panels)
 
 
 def draw_orbits(days, cells, width, maximum):
@@ -180,7 +173,7 @@ def draw_orbits(days, cells, width, maximum):
              text(35, 45, "年度贡献天际线", 27, cyan, 700),
              text(35, 76, (days[0]["date"] + "  —  " + days[-1]["date"]).replace("-", "."), 18, "#b7bfd9"),
              text(982, 45, "HUAHUA", 25, violet, 700, "end")]
-    save("skyline", 1020, 365, "星环轨道 · 从内到外依次为周日至周六，每个点代表一天", body, False)
+    save("skyline", 1020, 365, "星环轨道 · 从内到外依次为周日至周六，每个点代表一天", body)
 
 
 def graphics(days):
@@ -213,7 +206,7 @@ def graphics(days):
             body.append(f'<circle class="snake" cx="10" cy="10" r="{7-.47*i}" fill="{color}">'
                         f'<animateMotion path="{path}" dur="28s" begin="{.066*i}s" calcMode="linear" '
                         'keyPoints="0;0;1;1" keyTimes="0;.04;.92;1" repeatCount="indefinite"/></circle>')
-        save("snake-"+theme, width*18+2, 128, "贡献日历贪吃蛇", body, False)
+        save("snake-"+theme, width*18+2, 128, "贡献日历贪吃蛇", body)
 
 
 if __name__ == "__main__":
@@ -223,7 +216,5 @@ if __name__ == "__main__":
     cal = c["contributionCalendar"]
     days = [d for w in cal["weeks"] for d in w["contributionDays"]]
     assert len(days) >= 365 and sum(d["contributionCount"] for d in days) == cal["totalContributions"]
-    cards(user)
-    radar(c)
-    pair_charts()
+    pair_charts(user)
     graphics(days)
